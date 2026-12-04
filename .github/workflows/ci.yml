@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Unsigned build
+    runs-on: macos-26
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Select Xcode 26.5
+        run: |
+          set -euo pipefail
+          if [ ! -d /Applications/Xcode_26.5.app ]; then
+            echo "Xcode 26.5 is not installed on this runner."
+            ls -1 /Applications | grep -i -E 'xcode|Xcode' || true
+            exit 1
+          fi
+          sudo xcode-select -s /Applications/Xcode_26.5.app
+          xcodebuild -version
+
+      - name: Unit tests
+        run: swift test --package-path GraftKit
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate project
+        run: xcodegen generate
+
+      - name: Compile without signing
+        run: |
+          set -euo pipefail
+          xcodebuild \
+            -project Graft.xcodeproj \
+            -scheme Graft \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath "${RUNNER_TEMP}/DerivedData" \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            DEVELOPMENT_TEAM="" \
+            build

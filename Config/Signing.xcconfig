@@ -1,0 +1,3 @@
+// The profile name is filled by the TestFlight workflow after it decodes the App Store profile.
+// Unsigned CI leaves it empty and builds with CODE_SIGNING_ALLOWED=NO.
+GRAFT_PROFILE_APP =
