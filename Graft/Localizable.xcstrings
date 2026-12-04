@@ -1,6 +1,17 @@
 {
   "sourceLanguage": "en",
   "strings": {
+    "%lld of 5": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5 üzerinden %lld"
+          }
+        }
+      }
+    },
     "6-digit code": {
       "extractionState": "manual",
       "localizations": {
@@ -12,6 +23,17 @@
         }
       }
     },
+    "A few words help other people choosing a clinic. Write whatever you think, good or bad.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Birkaç kelime, klinik seçen başka insanlara yardımcı olur. Ne düşünüyorsan yaz, iyi ya da kötü."
+          }
+        }
+      }
+    },
     "A minute, same place and light as last time.": {
       "extractionState": "manual",
       "localizations": {
@@ -19,6 +41,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bir dakika; geçen seferki yer ve ışık."
+          }
+        }
+      }
+    },
+    "A personal link to your clinic's page. It counts how many people visit; nobody gets a reward or payment.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kliniğinin sayfasına kişisel bir link. Kaç kişinin ziyaret ettiğini sayar; kimse ödül ya da ödeme almaz."
+          }
+        }
+      }
+    },
+    "Anything you'd like your clinic to know? (optional)": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kliniğinin bilmesini istediğin bir şey var mı? (isteğe bağlı)"
           }
         }
       }
@@ -408,6 +452,17 @@
         }
       }
     },
+    "How happy are you with your recovery so far?": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Şu ana kadar iyileşmenden ne kadar memnunsun?"
+          }
+        }
+      }
+    },
     "I don't have an invite, use a code": {
       "extractionState": "manual",
       "localizations": {
@@ -562,6 +617,17 @@
         }
       }
     },
+    "Month %lld: how is it going?": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld. ay: nasıl gidiyor?"
+          }
+        }
+      }
+    },
     "More light, please": {
       "extractionState": "manual",
       "localizations": {
@@ -650,6 +716,17 @@
         }
       }
     },
+    "Not now": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Şimdi değil"
+          }
+        }
+      }
+    },
     "Open the camera": {
       "extractionState": "manual",
       "localizations": {
@@ -716,6 +793,17 @@
         }
       }
     },
+    "Recommend my clinic": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kliniğimi öner"
+          }
+        }
+      }
+    },
     "Retake": {
       "extractionState": "manual",
       "localizations": {
@@ -756,6 +844,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Örnek bir güne bak"
+          }
+        }
+      }
+    },
+    "Send": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gönder"
           }
         }
       }
@@ -914,6 +1013,28 @@
         }
       }
     },
+    "That didn't send. Check your connection and try again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gönderilemedi. Bağlantını kontrol edip tekrar dene."
+          }
+        }
+      }
+    },
+    "The clinic that did my hair transplant": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saç ekimimi yapan klinik"
+          }
+        }
+      }
+    },
     "The guide could not be loaded.": {
       "extractionState": "manual",
       "localizations": {
@@ -921,6 +1042,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Rehber yüklenemedi."
+          }
+        }
+      }
+    },
+    "The link couldn't be created right now.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Link şu an oluşturulamadı."
           }
         }
       }
@@ -1134,6 +1266,17 @@
         }
       }
     },
+    "Would you leave a review?": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bir yorum bırakır mısın?"
+          }
+        }
+      }
+    },
     "Write to %@ on WhatsApp": {
       "extractionState": "manual",
       "localizations": {
@@ -1251,6 +1394,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Operasyonun"
+          }
+        }
+      }
+    },
+    "Your score and note go to your clinic as you write them.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puanın ve notun kliniğine yazdığın gibi gider."
           }
         }
       }

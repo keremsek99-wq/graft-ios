@@ -217,6 +217,11 @@ struct SettingsView: View {
                 NavigationLink("Consents") { ConsentsView() }
             }
             Section {
+                ReferralRow()
+            } footer: {
+                Text("A personal link to your clinic's page. It counts how many people visit; nobody gets a reward or payment.")
+            }
+            Section {
                 Button("Sign out") { Task { await backend.signOut() } }
             }
             Section {

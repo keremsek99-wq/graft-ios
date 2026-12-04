@@ -45,6 +45,8 @@ final class Backend {
     private(set) var sessions: [SessionRow] = []
     /// Active (not revoked) consents, by kind.
     private(set) var consents: [String: ConsentRow] = [:]
+    /// Milestone months (3, 6, 9, 12) the patient has already rated.
+    private(set) var ratedMonths: Set<Int> = []
     /// An invite token from a link, kept until it is redeemed.
     private(set) var pendingInvite: String?
 
@@ -112,6 +114,12 @@ final class Backend {
                 .execute()
                 .value) ?? []
             consents = Dictionary(consentRows.filter { $0.revokedAt == nil }.map { ($0.kind, $0) }, uniquingKeysWith: { a, _ in a })
+            let ratingRows: [RatingRow] = (try? await client.from("ratings")
+                .select("month")
+                .eq("patient_id", value: p.id)
+                .execute()
+                .value) ?? []
+            ratedMonths = Set(ratingRows.map(\.month))
             if let procedure {
                 sessions = (try? await client.from("photo_sessions")
                     .select("id, planned_day, due_date, taken_at")
@@ -136,6 +144,27 @@ final class Backend {
         overrides = []
         sessions = []
         consents = [:]
+        ratedMonths = []
+    }
+
+    // MARK: - Satisfaction, reviews, referrals
+
+    /// The score and note go to the clinic as given. The review links are shown to every patient
+    /// from month 9 whatever the score: asking only happy patients (review gating) is not allowed.
+    func submitRating(month: Int, score: Int, note: String) async throws {
+        guard let client, let patient else { throw BackendError.notConfigured }
+        let trimmed = note.trimmingCharacters(in: .whitespacesAndNewlines)
+        try await client.from("ratings")
+            .insert(NewRating(patient_id: patient.id, month: month, score: score, note: trimmed.isEmpty ? nil : String(trimmed.prefix(500))))
+            .execute()
+        ratedMonths.insert(month)
+    }
+
+    /// The patient's personal link to the clinic's page. Tracking only: no reward or payment.
+    func referralLink() async throws -> URL {
+        guard let client, let origin = AppConfig.webOrigin else { throw BackendError.notConfigured }
+        let code: String = try await client.rpc("my_referral_code").execute().value
+        return origin.appendingPathComponent("r").appendingPathComponent(code)
     }
 
     // MARK: - Consents (versioned, timestamped by the server, revocable)
