@@ -1,28 +1,115 @@
 import SwiftUI
 import GraftKit
 
-/// Scaffold flow: the promise, then a sample day built from the real phase engine.
-/// Sign-in with an invite or clinic code replaces the sample in the next pull request.
+/// Sign in → join the clinic → enter the procedure → Today.
+/// A build without a Supabase key shows only the promise and a sample day.
 struct RootView: View {
+    @Environment(Backend.self) private var backend
     @State private var showingSample = false
-    private let engine: PhaseEngine? = (try? GuideContent.bundled()).map(PhaseEngine.init)
+    @State private var showingSignIn = false
+    @State private var capturing: SessionRow?
+    @State private var showingTimelapse = false
+    @State private var showingNormalCheck = false
+    @State private var ratingMonth: Int?
+    @AppStorage("graft.reviewLinksDismissed") private var reviewLinksDismissed = false
+    /// The patient id whose consents screen has been shown once after setup.
+    @AppStorage("graft.consentsShownFor") private var consentsShownFor = ""
+    private let content: GuideContent? = try? GuideContent.bundled()
 
     var body: some View {
         NavigationStack {
-            WelcomeView(onSample: { showingSample = true })
-                .navigationDestination(isPresented: $showingSample) {
-                    if let engine {
-                        let today = LocalDate.today()
-                        TodayView(engine: engine, opDate: today.adding(days: -23), today: today)
+            Group {
+                switch backend.phase {
+                case .loading:
+                    ProgressView()
+                case .signedOut:
+                    WelcomeView(
+                        onStart: AppConfig.isConfigured ? { showingSignIn = true } : nil,
+                        onSample: { showingSample = true }
+                    )
+                case .needsClinic:
+                    JoinClinicView()
+                case .needsSetup:
+                    SetupView()
+                case .ready where backend.patient.map({ $0.id != consentsShownFor }) ?? false:
+                    ConsentsView(onboarding: true, onDone: { consentsShownFor = backend.patient?.id ?? "" })
+                case .ready:
+                    if let content, let procedure = backend.procedure, let opDate = LocalDate(iso: procedure.opDate) {
+                        TodayView(
+                            engine: PhaseEngine(content: content.applying(backend.overrides)),
+                            opDate: opDate,
+                            today: LocalDate.today(),
+                            clinicName: backend.clinic?.name,
+                            photosDue: backend.sessionDueNow != nil,
+                            nextPhotoDate: backend.nextSession.flatMap { LocalDate(iso: $0.dueDate) },
+                            onTakePhotos: { capturing = backend.sessionDueNow },
+                            onTimelapse: PhotoStore.shared.photos.count >= 2 ? { showingTimelapse = true } : nil,
+                            onNormalCheck: { showingNormalCheck = true },
+                            ratingMonth: Milestones.ratingDue(day: Journey.day(opDate: opDate, today: LocalDate.today()), answered: backend.ratedMonths),
+                            onRate: { ratingMonth = Milestones.ratingDue(day: Journey.day(opDate: opDate, today: LocalDate.today()), answered: backend.ratedMonths) },
+                            showReviewLinks: !reviewLinksDismissed
+                                && Milestones.showsReviewLinks(day: Journey.day(opDate: opDate, today: LocalDate.today()))
+                                && (backend.clinic?.reviewGoogleUrl != nil || backend.clinic?.reviewTrustpilotUrl != nil),
+                            onDismissReviewLinks: { reviewLinksDismissed = true }
+                        )
+                        .toolbar {
+                            NavigationLink { SettingsView() } label: { Image(systemName: "gearshape") }
+                                .accessibilityLabel(Text("Settings"))
+                        }
                     } else {
                         Text("The guide could not be loaded.")
                     }
                 }
+            }
+            .navigationDestination(isPresented: $showingSample) {
+                if let content {
+                    let today = LocalDate.today()
+                    TodayView(engine: PhaseEngine(content: content), opDate: today.adding(days: -23), today: today, clinicName: nil)
+                } else {
+                    Text("The guide could not be loaded.")
+                }
+            }
+            .navigationDestination(isPresented: $showingSignIn) {
+                SignInView()
+            }
+            .navigationDestination(isPresented: $showingTimelapse) {
+                TimelapseView()
+            }
+            .navigationDestination(item: $ratingMonth) { month in
+                RatingView(month: month, onDone: { ratingMonth = nil })
+            }
+            .navigationDestination(isPresented: $showingNormalCheck) {
+                if let content, let procedure = backend.procedure, let opDate = LocalDate(iso: procedure.opDate) {
+                    NormalCheckView(
+                        engine: PhaseEngine(content: content.applying(backend.overrides)),
+                        day: Journey.day(opDate: opDate, today: LocalDate.today())
+                    )
+                }
+            }
+            .navigationDestination(item: $capturing) { session in
+                CaptureFlowView(
+                    day: session.plannedDay,
+                    sessionId: session.id,
+                    angles: PhotoPlan.angles(zones: backend.procedure?.zones ?? []),
+                    onFinish: { capturing = nil }
+                )
+            }
         }
+        .tint(accent)
+        .task { await backend.refresh() }
+        .onChange(of: backend.phase) { _, phase in
+            if phase != .signedOut { showingSignIn = false }
+        }
+    }
+
+    /// The clinic's colour where it stays readable and clear of the safety colours; otherwise GRAFT's.
+    private var accent: Color {
+        Color(hexString: BrandGuard.accent(for: backend.clinic?.primaryColor).hex) ?? Theme.accent
     }
 }
 
 struct WelcomeView: View {
+    var onStart: (() -> Void)?
     var onSample: () -> Void
 
     var body: some View {
@@ -41,13 +128,25 @@ struct WelcomeView: View {
                     .foregroundStyle(Theme.ink2)
                     .fixedSize(horizontal: false, vertical: true)
                 Spacer()
-                Button(action: onSample) {
-                    Text("See a sample day")
-                        .font(.headline)
-                        .frame(maxWidth: .infinity, minHeight: 52)
+                if let onStart {
+                    Button(action: onStart) {
+                        Text("Get started")
+                            .font(.headline)
+                            .frame(maxWidth: .infinity, minHeight: 52)
+                    }
+                    .buttonStyle(.borderedProminent)
+                    .buttonBorderShape(.roundedRectangle(radius: 16))
+                    Button("See a sample day", action: onSample)
+                        .frame(maxWidth: .infinity)
+                } else {
+                    Button(action: onSample) {
+                        Text("See a sample day")
+                            .font(.headline)
+                            .frame(maxWidth: .infinity, minHeight: 52)
+                    }
+                    .buttonStyle(.borderedProminent)
+                    .buttonBorderShape(.roundedRectangle(radius: 16))
                 }
-                .buttonStyle(.borderedProminent)
-                .buttonBorderShape(.roundedRectangle(radius: 16))
                 Text("You'll need an invite or code from your clinic to start.")
                     .font(.footnote)
                     .foregroundStyle(Theme.ink2)

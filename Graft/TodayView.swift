@@ -6,6 +6,19 @@ struct TodayView: View {
     let engine: PhaseEngine
     let opDate: LocalDate
     let today: LocalDate
+    /// Shown under the day count once the patient is linked to a clinic.
+    var clinicName: String? = nil
+    /// Photo day: whether photos are due now, and when the next ones are.
+    var photosDue: Bool = false
+    var nextPhotoDate: LocalDate? = nil
+    var onTakePhotos: (() -> Void)? = nil
+    var onTimelapse: (() -> Void)? = nil
+    var onNormalCheck: (() -> Void)? = nil
+    /// Milestone month whose satisfaction question is open, if any.
+    var ratingMonth: Int? = nil
+    var onRate: (() -> Void)? = nil
+    var showReviewLinks = false
+    var onDismissReviewLinks: (() -> Void)? = nil
 
     @Environment(\.locale) private var locale
 
@@ -23,10 +36,77 @@ struct TodayView: View {
                     Text(phase.name.text(language))
                         .font(.headline)
                         .foregroundStyle(Theme.ink2)
+                    if let clinicName {
+                        Text("With \(clinicName)")
+                            .font(.footnote)
+                            .foregroundStyle(Theme.ink2)
+                    }
+                }
+                if let onTakePhotos, photosDue {
+                    Button(action: onTakePhotos) {
+                        HStack {
+                            VStack(alignment: .leading, spacing: 4) {
+                                Text("Photo day").font(.headline)
+                                Text("A minute, same place and light as last time.").font(.footnote)
+                            }
+                            Spacer()
+                            Image(systemName: "camera.fill")
+                        }
+                        .padding(16)
+                        .frame(maxWidth: .infinity)
+                        .foregroundStyle(.white)
+                        .background(Theme.accent, in: RoundedRectangle(cornerRadius: 18))
+                    }
+                    .buttonStyle(.plain)
+                } else if let nextPhotoDate {
+                    Text("Next photos: \(nextPhotoDate.dotted)")
+                        .font(.footnote)
+                        .foregroundStyle(Theme.ink2)
+                }
+                if let onTimelapse {
+                    Button(action: onTimelapse) {
+                        Label("My timelapse", systemImage: "play.rectangle")
+                            .font(.subheadline.weight(.semibold))
+                    }
+                }
+                if let ratingMonth, let onRate {
+                    Button(action: onRate) {
+                        HStack {
+                            Image(systemName: "star.bubble")
+                            Text("Month \(ratingMonth): how is it going?").font(.headline)
+                            Spacer()
+                            Image(systemName: "chevron.right").font(.footnote)
+                        }
+                        .padding(16)
+                        .frame(maxWidth: .infinity)
+                        .foregroundStyle(Theme.ink)
+                        .background(Theme.surface, in: RoundedRectangle(cornerRadius: 18))
+                        .overlay(RoundedRectangle(cornerRadius: 18).stroke(Theme.line))
+                    }
+                    .buttonStyle(.plain)
+                }
+                if showReviewLinks {
+                    ReviewLinksCard(onDismiss: { onDismissReviewLinks?() })
                 }
                 JourneyStrip(day: day)
                     .frame(height: 72)
                     .accessibilityLabel(Text("Week \(min(52, day / 7 + 1)) of 52"))
+                if let onNormalCheck {
+                    Button(action: onNormalCheck) {
+                        HStack {
+                            Image(systemName: "questionmark.circle")
+                            Text("Is this normal?").font(.headline)
+                            Spacer()
+                            Image(systemName: "chevron.right").font(.footnote)
+                        }
+                        .padding(16)
+                        .frame(maxWidth: .infinity)
+                        .foregroundStyle(Theme.ink)
+                        .background(Theme.surface, in: RoundedRectangle(cornerRadius: 18))
+                        .overlay(RoundedRectangle(cornerRadius: 18).stroke(Theme.line))
+                    }
+                    .buttonStyle(.plain)
+                }
                 CardView(title: "Do", text: phase.cards.doThis.text(language), tone: Theme.accent)
                 CardView(title: "Don't", text: phase.cards.avoid.text(language), tone: Theme.ink)
                 CardView(title: "Normal right now", text: phase.cards.normal.text(language), tone: Theme.normal)

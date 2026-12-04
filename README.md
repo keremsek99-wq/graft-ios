@@ -39,6 +39,8 @@ scripts/make_icon.py        draws the app icon (Pillow)
 | `ASC_APP_ID` | Apple ID of the GRAFT app record |
 | `APPLE_TEAM_ID` | `Y2QMC43SDB` |
 
+Repository **variable** (not a secret, the key is public by design): `SUPABASE_PUBLISHABLE_KEY` = the Supabase project's publishable key. Without it the build shows only the sample day.
+
 ## Still manual (App Store Connect)
 
 1. Certificates, Identifiers & Profiles → Identifiers → **+** → App IDs → App → Bundle ID (explicit) `com.keremsekerci.graft`, description `GRAFT`. No extra capabilities yet; Associated Domains is added with the invite-link pull request.
