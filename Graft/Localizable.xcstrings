@@ -1,6 +1,116 @@
 {
   "sourceLanguage": "en",
   "strings": {
+    "6-digit code": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "6 haneli kod"
+          }
+        }
+      }
+    },
+    "A minute, same place and light as last time.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bir dakika; geçen seferki yer ve ışık."
+          }
+        }
+      }
+    },
+    "Areas": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bölgeler"
+          }
+        }
+      }
+    },
+    "Back of the head": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ense"
+          }
+        }
+      }
+    },
+    "Centre your face like last time": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yüzünü geçen seferki gibi ortala"
+          }
+        }
+      }
+    },
+    "Check your email": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E-postanı kontrol et"
+          }
+        }
+      }
+    },
+    "Clinic code": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klinik kodu"
+          }
+        }
+      }
+    },
+    "Consents": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Onaylar"
+          }
+        }
+      }
+    },
+    "Continue": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Devam"
+          }
+        }
+      }
+    },
+    "Crown": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tepe"
+          }
+        }
+      }
+    },
     "Day %lld / 365": {
       "extractionState": "manual",
       "localizations": {
@@ -8,6 +118,50 @@
           "stringUnit": {
             "state": "translated",
             "value": "Gün %lld / 365"
+          }
+        }
+      }
+    },
+    "Delete account": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hesabı sil"
+          }
+        }
+      }
+    },
+    "Delete my account": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hesabımı sil"
+          }
+        }
+      }
+    },
+    "Delete your account?": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hesabın silinsin mi?"
+          }
+        }
+      }
+    },
+    "Deletes your photos, your answers and your account from GRAFT's servers. Photos and videos you saved to your own phone stay with you.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotoğraflarını, yanıtlarını ve hesabını GRAFT sunucularından siler. Kendi telefonuna kaydettiğin fotoğraf ve videolar sende kalır."
           }
         }
       }
@@ -34,6 +188,182 @@
         }
       }
     },
+    "Draft wording · %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taslak metin · %@"
+          }
+        }
+      }
+    },
+    "Each choice is separate and optional. Saying no changes nothing in your treatment, and you can change your mind here at any time.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Her seçim ayrıdır ve isteğe bağlıdır. Hayır demen tedavinde hiçbir şeyi değiştirmez; fikrini burada istediğin zaman değiştirebilirsin."
+          }
+        }
+      }
+    },
+    "Email": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E-posta"
+          }
+        }
+      }
+    },
+    "First name": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adın"
+          }
+        }
+      }
+    },
+    "Front": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ön"
+          }
+        }
+      }
+    },
+    "GRAFT needs the camera for your progress photos. You can allow it in Settings.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GRAFT, ilerleme fotoğrafların için kameraya ihtiyaç duyar. Ayarlar'dan izin verebilirsin."
+          }
+        }
+      }
+    },
+    "Get started": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Başla"
+          }
+        }
+      }
+    },
+    "Given on %@ · version %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ tarihinde verildi · sürüm %@"
+          }
+        }
+      }
+    },
+    "Grafts (optional)": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Greft sayısı (isteğe bağlı)"
+          }
+        }
+      }
+    },
+    "Hairline": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ön saç çizgisi"
+          }
+        }
+      }
+    },
+    "Hold still": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kımıldama"
+          }
+        }
+      }
+    },
+    "Hold the phone at eye level, push your hair back and look straight ahead. Line your face up with last time's photo.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Telefonu göz hizasında tut, saçını geriye at ve düz bak. Yüzünü geçen seferki fotoğrafla hizala."
+          }
+        }
+      }
+    },
+    "Hold the phone flat above your head, screen facing up. You won't see the screen: it clicks when it's level and takes the photo itself.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Telefonu başının üstünde düz tut, ekran yukarı baksın. Ekranı görmeyeceksin: düz olunca tık sesi gelir ve fotoğrafı kendisi çeker."
+          }
+        }
+      }
+    },
+    "Hold the phone like last time": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Telefonu geçen seferki gibi tut"
+          }
+        }
+      }
+    },
+    "Hold the phone upright behind your head, screen facing away from you. It takes the photo itself when it's straight.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Telefonu başının arkasında dik tut, ekran senden uzağa baksın. Düz olunca fotoğrafı kendisi çeker."
+          }
+        }
+      }
+    },
+    "I don't have an invite, use a code": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Davetim yok, kod kullanacağım"
+          }
+        }
+      }
+    },
     "In 12 months, you'll have a video of your own change.": {
       "extractionState": "manual",
       "localizations": {
@@ -41,6 +371,138 @@
           "stringUnit": {
             "state": "translated",
             "value": "12 ay sonra elinde kendi değişim videon olacak."
+          }
+        }
+      }
+    },
+    "Join my clinic": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kliniğime katıl"
+          }
+        }
+      }
+    },
+    "Keep and finish": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tut ve bitir"
+          }
+        }
+      }
+    },
+    "Keep your head level": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Başını düz tut"
+          }
+        }
+      }
+    },
+    "Keep, next view": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tut, sonraki açı"
+          }
+        }
+      }
+    },
+    "Language": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dil"
+          }
+        }
+      }
+    },
+    "Look straight at the camera": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kameraya düz bak"
+          }
+        }
+      }
+    },
+    "Mid-scalp": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orta bölge"
+          }
+        }
+      }
+    },
+    "More light, please": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Biraz daha ışık lazım"
+          }
+        }
+      }
+    },
+    "Move a little closer": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Biraz yaklaş"
+          }
+        }
+      }
+    },
+    "Move a little further away": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Biraz uzaklaş"
+          }
+        }
+      }
+    },
+    "Next photos: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sonraki fotoğraflar: %@"
+          }
+        }
+      }
+    },
+    "No password. We email you a sign-in link.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Şifre yok. E-postana bir giriş linki gönderiyoruz."
           }
         }
       }
@@ -56,6 +518,105 @@
         }
       }
     },
+    "Not lining up? Take it yourself.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hizalanmıyor mu? Kendin çek."
+          }
+        }
+      }
+    },
+    "Open the camera": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kamerayı aç"
+          }
+        }
+      }
+    },
+    "Open the link in the email on this iPhone. If the email shows a 6-digit code, you can type it here instead.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E-postadaki linki bu iPhone'da aç. E-postada 6 haneli bir kod varsa buraya da yazabilirsin."
+          }
+        }
+      }
+    },
+    "Photo %lld of %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotoğraf %lld / %lld"
+          }
+        }
+      }
+    },
+    "Photo day": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotoğraf günü"
+          }
+        }
+      }
+    },
+    "Procedure date": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Operasyon tarihi"
+          }
+        }
+      }
+    },
+    "Read the full text": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tam metni oku"
+          }
+        }
+      }
+    },
+    "Retake": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yeniden çek"
+          }
+        }
+      }
+    },
+    "Same place, same light as last time if you can. The photo takes itself when everything lines up.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mümkünse geçen seferki yer ve ışık. Her şey hizalanınca fotoğraf kendiliğinden çekilir."
+          }
+        }
+      }
+    },
     "See a sample day": {
       "extractionState": "manual",
       "localizations": {
@@ -63,6 +624,160 @@
           "stringUnit": {
             "state": "translated",
             "value": "Örnek bir güne bak"
+          }
+        }
+      }
+    },
+    "Send sign-in email": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giriş e-postası gönder"
+          }
+        }
+      }
+    },
+    "Settings": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ayarlar"
+          }
+        }
+      }
+    },
+    "Sign in": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giriş"
+          }
+        }
+      }
+    },
+    "Sign in with code": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kodla giriş yap"
+          }
+        }
+      }
+    },
+    "Sign out": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Çıkış yap"
+          }
+        }
+      }
+    },
+    "Six letters and numbers. Your clinic gives you this code.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Altı harf ve rakam. Bu kodu kliniğin verir."
+          }
+        }
+      }
+    },
+    "Something went wrong. Try again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bir şeyler ters gitti. Tekrar dene."
+          }
+        }
+      }
+    },
+    "Start my 12 months": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "12 ayımı başlat"
+          }
+        }
+      }
+    },
+    "Stop sharing and delete": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paylaşımı durdur ve sil"
+          }
+        }
+      }
+    },
+    "Stop sharing photos with your clinic?": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotoğraf paylaşımı durdurulsun mu?"
+          }
+        }
+      }
+    },
+    "Take the photo now": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotoğrafı şimdi çek"
+          }
+        }
+      }
+    },
+    "Technique": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teknik"
+          }
+        }
+      }
+    },
+    "That code didn't work. Ask for a new email.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kod çalışmadı. Yeni bir e-posta iste."
+          }
+        }
+      }
+    },
+    "That didn't save. Check your connection and try again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kaydedilemedi. Bağlantını kontrol edip tekrar dene."
           }
         }
       }
@@ -78,6 +793,160 @@
         }
       }
     },
+    "The photo couldn't be saved. Check that your iPhone has free space.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotoğraf kaydedilemedi. iPhone'unda boş yer olduğunu kontrol et."
+          }
+        }
+      }
+    },
+    "The photos already sent are deleted from the server. They stay on your iPhone.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daha önce gönderilen fotoğraflar sunucudan silinir. iPhone'unda kalırlar."
+          }
+        }
+      }
+    },
+    "This build can't connect yet.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu sürüm henüz bağlanamıyor."
+          }
+        }
+      }
+    },
+    "This can't be undone.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu işlem geri alınamaz."
+          }
+        }
+      }
+    },
+    "This invite has expired or was already used. Ask your clinic for a new one, or use the clinic code.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu davetin süresi dolmuş ya da kullanılmış. Kliniğinden yeni davet iste ya da klinik kodunu kullan."
+          }
+        }
+      }
+    },
+    "This photo stays on your iPhone. It goes to your clinic only if you've agreed to that.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu fotoğraf iPhone'unda kalır. Yalnızca izin verdiysen kliniğine gider."
+          }
+        }
+      }
+    },
+    "Today's progress photos take a minute. Same place, same light as last time.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bugünkü ilerleme fotoğrafları bir dakika sürer. Geçen seferki yer, geçen seferki ışık."
+          }
+        }
+      }
+    },
+    "Too bright: step out of direct light": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Çok parlak: doğrudan ışıktan uzaklaş"
+          }
+        }
+      }
+    },
+    "Use another email": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Başka bir e-posta kullan"
+          }
+        }
+      }
+    },
+    "We can't see your face yet": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yüzünü henüz göremiyoruz"
+          }
+        }
+      }
+    },
+    "We couldn't delete your account. Try again later.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hesabını silemedik. Daha sonra tekrar dene."
+          }
+        }
+      }
+    },
+    "We couldn't save this. Check your connection and try again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kaydedemedik. Bağlantını kontrol edip tekrar dene."
+          }
+        }
+      }
+    },
+    "We couldn't send the email. Check the address and try again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E-postayı gönderemedik. Adresi kontrol edip tekrar dene."
+          }
+        }
+      }
+    },
+    "We don't recognise that clinic code.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu klinik kodunu tanımıyoruz."
+          }
+        }
+      }
+    },
     "Week %lld of 52": {
       "extractionState": "manual",
       "localizations": {
@@ -89,6 +958,17 @@
         }
       }
     },
+    "With %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ ile"
+          }
+        }
+      }
+    },
     "You'll need an invite or code from your clinic to start.": {
       "extractionState": "manual",
       "localizations": {
@@ -96,6 +976,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "Başlamak için kliniğinden bir davet ya da kod alman gerekiyor."
+          }
+        }
+      }
+    },
+    "Your clinic": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kliniğin"
+          }
+        }
+      }
+    },
+    "Your clinic can tell you these if you're not sure.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Emin değilsen kliniğin söyleyebilir."
           }
         }
       }
@@ -118,6 +1020,39 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kliniğinizin talimatı önceliklidir."
+          }
+        }
+      }
+    },
+    "Your clinic's invite is ready.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kliniğinin daveti hazır."
+          }
+        }
+      }
+    },
+    "Your procedure": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Operasyonun"
+          }
+        }
+      }
+    },
+    "your clinic": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "kliniğin"
           }
         }
       }

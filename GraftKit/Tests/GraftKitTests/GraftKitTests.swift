@@ -127,3 +127,75 @@ final class BrandGuardTests: XCTestCase {
         XCTAssertEqual(BrandGuard.accent(for: nil).hex, BrandGuard.fallbackAccent)
     }
 }
+
+final class AlignmentTests: XCTestCase {
+    let target = AlignmentCheck.defaultFace
+
+    func testAMatchingFaceNeedsNothing() {
+        XCTAssertEqual(AlignmentCheck.face(target, target: target), [])
+    }
+
+    func testFaceHints() {
+        XCTAssertEqual(AlignmentCheck.face(nil, target: target), [.noFace])
+        var far = target
+        far.width = 0.30
+        XCTAssertEqual(AlignmentCheck.face(far, target: target), [.closer])
+        var tilted = target
+        tilted.roll = 9
+        tilted.centerX = 0.6
+        XCTAssertEqual(AlignmentCheck.face(tilted, target: target), [.centre, .levelHead])
+        var turned = target
+        turned.yaw = 20
+        XCTAssertEqual(AlignmentCheck.face(turned, target: target), [.lookStraight])
+    }
+
+    func testTiltAndLight() {
+        let crown = AlignmentCheck.defaultAttitude(for: .crown)
+        XCTAssertEqual(AlignmentCheck.tilt(Attitude(pitch: 3, roll: -2), target: crown), [])
+        XCTAssertEqual(AlignmentCheck.tilt(Attitude(pitch: 12, roll: 0), target: crown), [.tilt])
+        XCTAssertEqual(AlignmentCheck.tilt(nil, target: crown), [.tilt])
+        XCTAssertEqual(AlignmentCheck.light(0.1), [.tooDark])
+        XCTAssertEqual(AlignmentCheck.light(0.5), [])
+        XCTAssertEqual(AlignmentCheck.light(0.95), [.tooBright])
+    }
+
+    func testShutterFiresOnceAfterAHold() {
+        var shutter = AutoShutter(hold: 0.8)
+        XCTAssertFalse(shutter.update(aligned: true, at: 0))
+        XCTAssertFalse(shutter.update(aligned: false, at: 0.5), "losing alignment restarts the hold")
+        XCTAssertFalse(shutter.update(aligned: true, at: 1.0))
+        XCTAssertEqual(shutter.progress(at: 1.4), 0.5, accuracy: 0.001)
+        XCTAssertTrue(shutter.update(aligned: true, at: 1.8))
+        XCTAssertFalse(shutter.update(aligned: true, at: 2.5), "fires only once")
+        shutter.reset()
+        XCTAssertEqual(shutter.progress(at: 3), 0)
+    }
+
+    func testCrownOnlyWhenTheProcedureCoversIt() {
+        XCTAssertEqual(PhotoPlan.angles(zones: ["hairline"]), [.front, .donor])
+        XCTAssertEqual(PhotoPlan.angles(zones: ["hairline", "crown"]), [.front, .crown, .donor])
+    }
+}
+
+final class ConsentTests: XCTestCase {
+    func testEveryConsentHasEnglishAndTurkish() throws {
+        let catalog = try ConsentCatalog.bundled()
+        XCTAssertEqual(Set(catalog.texts.map(\.kind)), Set(ConsentKind.allCases))
+        for text in catalog.texts {
+            XCTAssertNotNil(text.body.values["en"])
+            XCTAssertNotNil(text.body.values["tr"])
+        }
+        XCTAssertNotNil(LocalDate(iso: catalog.version), "version doubles as the database's version format")
+    }
+
+    func testRenderingNamesTheClinicAndFingerprintsTheText() throws {
+        let catalog = try ConsentCatalog.bundled()
+        let shown = try XCTUnwrap(catalog.rendered(.a, language: "tr", clinic: "Demo Klinik"))
+        XCTAssertTrue(shown.title.contains("Demo Klinik"))
+        XCTAssertFalse(shown.body.contains("{clinic}"))
+        let print = ConsentCatalog.fingerprint(title: shown.title, body: shown.body)
+        XCTAssertEqual(print.count, 64)
+        XCTAssertNotEqual(print, ConsentCatalog.fingerprint(title: shown.title, body: shown.body + " "))
+        XCTAssertEqual(ConsentCatalog.sha256("abc"), "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad")
+    }
+}

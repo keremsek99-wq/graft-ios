@@ -1,0 +1,50 @@
+{
+  "review": "HUKUK ONAYI GEREKİR",
+  "version": "2026-12-04",
+  "texts": [
+    {
+      "kind": "a",
+      "title": {
+        "en": "Share my progress photos with {clinic}",
+        "tr": "İlerleme fotoğraflarımı {clinic} ile paylaş"
+      },
+      "body": {
+        "en": "I agree that the photos of my head and hairline that I take in GRAFT are sent to {clinic}, so that its medical team can follow my recovery. These photos are health data. They are stored encrypted on servers in the European Union (Frankfurt) and only {clinic}'s team can see them. GRAFT processes them on the clinic's behalf and for no other purpose.\n\nThis consent is voluntary. Without it my treatment and aftercare do not change; my photos then stay only on my iPhone. I can withdraw it at any time in Settings → Consents. When I do, the photos already sent are deleted from the server. Withdrawal does not affect sharing that happened before it.",
+        "tr": "GRAFT'ta çektiğim baş ve saç çizgisi fotoğraflarımın, tıbbi ekibin iyileşmemi takip edebilmesi için {clinic} ile paylaşılmasına açık rıza veriyorum. Bu fotoğraflar sağlık verisidir. Avrupa Birliği'ndeki (Frankfurt) sunucularda şifreli saklanır ve yalnızca {clinic} ekibi görebilir. GRAFT bu verileri kliniğin adına ve başka hiçbir amaçla işlemez.\n\nBu rıza isteğe bağlıdır. Vermezsem tedavim ve takibim değişmez; fotoğraflarım yalnızca iPhone'umda kalır. Rızamı istediğim zaman Ayarlar → Onaylar bölümünden geri alabilirim. Geri aldığımda daha önce gönderilen fotoğraflar sunucudan silinir. Geri alma, öncesinde yapılan paylaşımı etkilemez."
+      }
+    },
+    {
+      "kind": "b_blur",
+      "title": {
+        "en": "{clinic} may show my timelapse with my face blurred",
+        "tr": "{clinic} zaman atlamalı videomu yüzüm bulanık olarak kullanabilir"
+      },
+      "body": {
+        "en": "I agree that {clinic} may use my before-and-after timelapse, with my face blurred, on its website and social media to inform future patients. Before anything is used I will see the exact video in the app, and nothing is published without that preview. Every frame shows its date; the photos are not retouched or filtered.\n\nI receive no payment, discount or other benefit for this consent, and refusing it changes nothing in my treatment. I can withdraw it at any time in Settings → Consents; {clinic} must then stop any new use and remove content it controls.",
+        "tr": "{clinic}'in, yüzüm bulanıklaştırılmış öncesi-sonrası zaman atlamalı videomu, gelecekteki hastaları bilgilendirmek amacıyla web sitesinde ve sosyal medyada kullanmasına açık rıza veriyorum. Herhangi bir kullanımdan önce videonun kendisini app'te göreceğim; bu ön izleme olmadan hiçbir şey yayımlanmaz. Her karede tarih yer alır; fotoğraflar rötuşlanmaz, filtre uygulanmaz.\n\nBu rıza karşılığında ödeme, indirim ya da başka bir menfaat almıyorum; vermemem tedavimde hiçbir şeyi değiştirmez. Rızamı istediğim zaman Ayarlar → Onaylar bölümünden geri alabilirim; {clinic} bu durumda yeni kullanımı durdurmak ve kontrolündeki içeriği kaldırmak zorundadır."
+      }
+    },
+    {
+      "kind": "b_face",
+      "title": {
+        "en": "{clinic} may show my timelapse with my face visible",
+        "tr": "{clinic} zaman atlamalı videomu yüzüm görünür şekilde kullanabilir"
+      },
+      "body": {
+        "en": "I agree that {clinic} may use my before-and-after timelapse with my face visible on its website and social media to inform future patients. This is separate from the blurred version and needs its own consent. Before anything is used I will see the exact video in the app, and nothing is published without that preview. Every frame shows its date; the photos are not retouched or filtered.\n\nI receive no payment, discount or other benefit for this consent, and refusing it changes nothing in my treatment. I can withdraw it at any time in Settings → Consents; {clinic} must then stop any new use and remove content it controls.",
+        "tr": "{clinic}'in, yüzüm görünür şekilde öncesi-sonrası zaman atlamalı videomu, gelecekteki hastaları bilgilendirmek amacıyla web sitesinde ve sosyal medyada kullanmasına açık rıza veriyorum. Bu, bulanık sürümden ayrıdır ve ayrı rıza gerektirir. Herhangi bir kullanımdan önce videonun kendisini app'te göreceğim; bu ön izleme olmadan hiçbir şey yayımlanmaz. Her karede tarih yer alır; fotoğraflar rötuşlanmaz, filtre uygulanmaz.\n\nBu rıza karşılığında ödeme, indirim ya da başka bir menfaat almıyorum; vermemem tedavimde hiçbir şeyi değiştirmez. Rızamı istediğim zaman Ayarlar → Onaylar bölümünden geri alabilirim; {clinic} bu durumda yeni kullanımı durdurmak ve kontrolündeki içeriği kaldırmak zorundadır."
+      }
+    },
+    {
+      "kind": "c",
+      "title": {
+        "en": "Messages from {clinic} about news and offers",
+        "tr": "{clinic}'den haber ve kampanya mesajları"
+      },
+      "body": {
+        "en": "I agree that {clinic} may send me news and offers by email or WhatsApp. This is separate from aftercare messages about my recovery, which I receive anyway. I can withdraw at any time in Settings → Consents.",
+        "tr": "{clinic}'in bana e-posta veya WhatsApp ile haber ve kampanya mesajları göndermesine izin veriyorum. Bu, iyileşmemle ilgili takip mesajlarından ayrıdır; onları her durumda alırım. İznimi istediğim zaman Ayarlar → Onaylar bölümünden geri alabilirim."
+      }
+    }
+  ]
+}

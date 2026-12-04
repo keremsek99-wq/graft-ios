@@ -3,10 +3,15 @@ import GraftKit
 
 @main
 struct GraftApp: App {
+    @State private var backend = Backend.shared
+
     var body: some Scene {
         WindowGroup {
             RootView()
-                .tint(Theme.accent)
+                .environment(backend)
+                .onOpenURL { url in
+                    Task { await backend.handle(url: url) }
+                }
         }
     }
 }
