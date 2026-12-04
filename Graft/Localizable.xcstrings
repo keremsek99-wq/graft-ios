@@ -1,6 +1,61 @@
 {
   "sourceLanguage": "en",
   "strings": {
+    "6-digit code": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "6 haneli kod"
+          }
+        }
+      }
+    },
+    "Areas": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bölgeler"
+          }
+        }
+      }
+    },
+    "Check your email": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E-postanı kontrol et"
+          }
+        }
+      }
+    },
+    "Clinic code": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klinik kodu"
+          }
+        }
+      }
+    },
+    "Crown": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tepe"
+          }
+        }
+      }
+    },
     "Day %lld / 365": {
       "extractionState": "manual",
       "localizations": {
@@ -8,6 +63,50 @@
           "stringUnit": {
             "state": "translated",
             "value": "Gün %lld / 365"
+          }
+        }
+      }
+    },
+    "Delete account": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hesabı sil"
+          }
+        }
+      }
+    },
+    "Delete my account": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hesabımı sil"
+          }
+        }
+      }
+    },
+    "Delete your account?": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hesabın silinsin mi?"
+          }
+        }
+      }
+    },
+    "Deletes your photos, your answers and your account from GRAFT's servers. Photos and videos you saved to your own phone stay with you.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotoğraflarını, yanıtlarını ve hesabını GRAFT sunucularından siler. Kendi telefonuna kaydettiğin fotoğraf ve videolar sende kalır."
           }
         }
       }
@@ -34,6 +133,72 @@
         }
       }
     },
+    "Email": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E-posta"
+          }
+        }
+      }
+    },
+    "First name": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adın"
+          }
+        }
+      }
+    },
+    "Get started": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Başla"
+          }
+        }
+      }
+    },
+    "Grafts (optional)": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Greft sayısı (isteğe bağlı)"
+          }
+        }
+      }
+    },
+    "Hairline": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ön saç çizgisi"
+          }
+        }
+      }
+    },
+    "I don't have an invite, use a code": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Davetim yok, kod kullanacağım"
+          }
+        }
+      }
+    },
     "In 12 months, you'll have a video of your own change.": {
       "extractionState": "manual",
       "localizations": {
@@ -41,6 +206,50 @@
           "stringUnit": {
             "state": "translated",
             "value": "12 ay sonra elinde kendi değişim videon olacak."
+          }
+        }
+      }
+    },
+    "Join my clinic": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kliniğime katıl"
+          }
+        }
+      }
+    },
+    "Language": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dil"
+          }
+        }
+      }
+    },
+    "Mid-scalp": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orta bölge"
+          }
+        }
+      }
+    },
+    "No password. We email you a sign-in link.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Şifre yok. E-postana bir giriş linki gönderiyoruz."
           }
         }
       }
@@ -56,6 +265,28 @@
         }
       }
     },
+    "Open the link in the email on this iPhone. If the email shows a 6-digit code, you can type it here instead.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E-postadaki linki bu iPhone'da aç. E-postada 6 haneli bir kod varsa buraya da yazabilirsin."
+          }
+        }
+      }
+    },
+    "Procedure date": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Operasyon tarihi"
+          }
+        }
+      }
+    },
     "See a sample day": {
       "extractionState": "manual",
       "localizations": {
@@ -63,6 +294,116 @@
           "stringUnit": {
             "state": "translated",
             "value": "Örnek bir güne bak"
+          }
+        }
+      }
+    },
+    "Send sign-in email": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giriş e-postası gönder"
+          }
+        }
+      }
+    },
+    "Settings": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ayarlar"
+          }
+        }
+      }
+    },
+    "Sign in": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giriş"
+          }
+        }
+      }
+    },
+    "Sign in with code": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kodla giriş yap"
+          }
+        }
+      }
+    },
+    "Sign out": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Çıkış yap"
+          }
+        }
+      }
+    },
+    "Six letters and numbers. Your clinic gives you this code.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Altı harf ve rakam. Bu kodu kliniğin verir."
+          }
+        }
+      }
+    },
+    "Something went wrong. Try again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bir şeyler ters gitti. Tekrar dene."
+          }
+        }
+      }
+    },
+    "Start my 12 months": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "12 ayımı başlat"
+          }
+        }
+      }
+    },
+    "Technique": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teknik"
+          }
+        }
+      }
+    },
+    "That code didn't work. Ask for a new email.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kod çalışmadı. Yeni bir e-posta iste."
           }
         }
       }
@@ -78,6 +419,94 @@
         }
       }
     },
+    "This build can't connect yet.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu sürüm henüz bağlanamıyor."
+          }
+        }
+      }
+    },
+    "This can't be undone.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu işlem geri alınamaz."
+          }
+        }
+      }
+    },
+    "This invite has expired or was already used. Ask your clinic for a new one, or use the clinic code.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu davetin süresi dolmuş ya da kullanılmış. Kliniğinden yeni davet iste ya da klinik kodunu kullan."
+          }
+        }
+      }
+    },
+    "Use another email": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Başka bir e-posta kullan"
+          }
+        }
+      }
+    },
+    "We couldn't delete your account. Try again later.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hesabını silemedik. Daha sonra tekrar dene."
+          }
+        }
+      }
+    },
+    "We couldn't save this. Check your connection and try again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kaydedemedik. Bağlantını kontrol edip tekrar dene."
+          }
+        }
+      }
+    },
+    "We couldn't send the email. Check the address and try again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E-postayı gönderemedik. Adresi kontrol edip tekrar dene."
+          }
+        }
+      }
+    },
+    "We don't recognise that clinic code.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu klinik kodunu tanımıyoruz."
+          }
+        }
+      }
+    },
     "Week %lld of 52": {
       "extractionState": "manual",
       "localizations": {
@@ -89,6 +518,17 @@
         }
       }
     },
+    "With %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ ile"
+          }
+        }
+      }
+    },
     "You'll need an invite or code from your clinic to start.": {
       "extractionState": "manual",
       "localizations": {
@@ -96,6 +536,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "Başlamak için kliniğinden bir davet ya da kod alman gerekiyor."
+          }
+        }
+      }
+    },
+    "Your clinic": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kliniğin"
+          }
+        }
+      }
+    },
+    "Your clinic can tell you these if you're not sure.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Emin değilsen kliniğin söyleyebilir."
           }
         }
       }
@@ -118,6 +580,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kliniğinizin talimatı önceliklidir."
+          }
+        }
+      }
+    },
+    "Your clinic's invite is ready.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kliniğinin daveti hazır."
+          }
+        }
+      }
+    },
+    "Your procedure": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Operasyonun"
           }
         }
       }

@@ -170,6 +170,7 @@ xcodebuild archive \
   -archivePath "${RUNNER_TEMP}/Graft.xcarchive" \
   -derivedDataPath "${RUNNER_TEMP}/DerivedData" \
   CURRENT_PROJECT_VERSION="$BUILD_NUMBER" \
+  GRAFT_SUPABASE_KEY="${SUPABASE_PUBLISHABLE_KEY:-}" \
   DEVELOPMENT_TEAM="$APPLE_TEAM_ID" \
   CODE_SIGN_STYLE=Manual \
   CODE_SIGN_IDENTITY="Apple Distribution"

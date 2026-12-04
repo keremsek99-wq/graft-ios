@@ -1,0 +1,209 @@
+import Foundation
+import Observation
+import Supabase
+import GraftKit
+
+/// Where the patient is in getting started.
+enum AppPhase: Equatable {
+    case loading
+    /// Not signed in (or the app was built without a Supabase key: sample day only).
+    case signedOut
+    /// Signed in but not yet linked to a clinic: redeem the invite or enter the clinic code.
+    case needsClinic
+    /// Linked to a clinic, procedure details not entered yet.
+    case needsSetup
+    case ready
+}
+
+enum BackendError: LocalizedError {
+    case notConfigured
+    case deleteFailed
+    case server(String)
+
+    var errorDescription: String? {
+        switch self {
+        case .notConfigured: return String(localized: "This build can't connect yet.")
+        case .deleteFailed: return String(localized: "We couldn't delete your account. Try again later.")
+        case .server(let message): return message
+        }
+    }
+}
+
+/// The app's single connection to GRAFT's backend. Row level security on the server decides
+/// what this patient can read and write; nothing here is trusted for that.
+@MainActor
+@Observable
+final class Backend {
+    static let shared = Backend()
+
+    let client: SupabaseClient?
+    private(set) var phase: AppPhase = .loading
+    private(set) var patient: PatientRow?
+    private(set) var clinic: ClinicRow?
+    private(set) var procedure: ProcedureRow?
+    private(set) var overrides: [ContentOverride] = []
+    /// An invite token from a link, kept until it is redeemed.
+    private(set) var pendingInvite: String?
+
+    private static let inviteKey = "graft.pendingInvite"
+
+    init() {
+        if let url = AppConfig.supabaseURL, let key = AppConfig.supabaseKey {
+            client = SupabaseClient(
+                supabaseURL: url,
+                supabaseKey: key,
+                options: SupabaseClientOptions(auth: .init(redirectToURL: AppConfig.authCallback, emitLocalSessionAsInitialSession: true))
+            )
+        } else {
+            client = nil
+        }
+        pendingInvite = UserDefaults.standard.string(forKey: Self.inviteKey)
+    }
+
+    // MARK: - State
+
+    func refresh() async {
+        guard let client, let session = client.auth.currentSession else {
+            clear()
+            phase = .signedOut
+            return
+        }
+        do {
+            let userId = session.user.id.uuidString.lowercased()
+            let patients: [PatientRow] = try await client.from("patients")
+                .select("id, clinic_id, first_name, language")
+                .eq("user_id", value: userId)
+                .limit(1)
+                .execute()
+                .value
+            guard let p = patients.first else {
+                clear()
+                phase = .needsClinic
+                return
+            }
+            patient = p
+            let clinics: [ClinicRow] = try await client.from("clinics")
+                .select("id, name, primary_color, whatsapp, review_google_url, review_trustpilot_url")
+                .eq("id", value: p.clinicId)
+                .limit(1)
+                .execute()
+                .value
+            clinic = clinics.first
+            let procedures: [ProcedureRow] = try await client.from("procedures")
+                .select("id, op_date, technique, grafts, zones")
+                .eq("patient_id", value: p.id)
+                .order("op_date", ascending: false)
+                .limit(1)
+                .execute()
+                .value
+            procedure = procedures.first
+            let rows: [OverrideRow] = (try? await client.from("content_overrides")
+                .select("content_key, language, body")
+                .eq("clinic_id", value: p.clinicId)
+                .execute()
+                .value) ?? []
+            overrides = rows.map { ContentOverride(contentKey: $0.contentKey, language: $0.language, body: $0.body) }
+            phase = procedure == nil ? .needsSetup : .ready
+        } catch {
+            // Keep whatever we had; a later refresh retries. A signed-out session lands here too.
+            if patient == nil { phase = .needsClinic }
+        }
+    }
+
+    private func clear() {
+        patient = nil
+        clinic = nil
+        procedure = nil
+        overrides = []
+    }
+
+    // MARK: - Sign-in
+
+    /// Emails a sign-in link (and, with a custom template, a 6-digit code). Creates the account if new.
+    func sendSignInEmail(to email: String) async throws {
+        guard let client else { throw BackendError.notConfigured }
+        try await client.auth.signInWithOTP(email: email, redirectTo: AppConfig.authCallback, shouldCreateUser: true)
+    }
+
+    func verify(email: String, code: String) async throws {
+        guard let client else { throw BackendError.notConfigured }
+        _ = try await client.auth.verifyOTP(email: email, token: code, type: .email)
+        await refresh()
+    }
+
+    /// graft://auth-callback?... from the sign-in email, or graft://invite/<token> from an invite page.
+    func handle(url: URL) async {
+        if url.host == "invite" {
+            let token = url.lastPathComponent
+            if token.count == 64, token.allSatisfy({ $0.isHexDigit }) {
+                pendingInvite = token
+                UserDefaults.standard.set(token, forKey: Self.inviteKey)
+            }
+            await refresh()
+            return
+        }
+        guard let client, url.host == "auth-callback" else { return }
+        _ = try? await client.auth.session(from: url)
+        await refresh()
+    }
+
+    func signOut() async {
+        try? await client?.auth.signOut()
+        clear()
+        phase = .signedOut
+    }
+
+    // MARK: - Joining a clinic and setup
+
+    /// Redeems the pending invite, or joins with the clinic's six-character code.
+    func join(clinicCode: String, firstName: String, language: String) async throws {
+        guard let client else { throw BackendError.notConfigured }
+        let name = firstName.trimmingCharacters(in: .whitespacesAndNewlines)
+        if let token = pendingInvite {
+            try await client.rpc("redeem_invite", params: RedeemInviteParams(p_token: token, p_first_name: name.isEmpty ? nil : name, p_language: language)).execute()
+            pendingInvite = nil
+            UserDefaults.standard.removeObject(forKey: Self.inviteKey)
+        } else {
+            try await client.rpc("join_clinic", params: JoinClinicParams(p_code: clinicCode, p_first_name: name, p_language: language)).execute()
+        }
+        await refresh()
+    }
+
+    func forgetInvite() {
+        pendingInvite = nil
+        UserDefaults.standard.removeObject(forKey: Self.inviteKey)
+    }
+
+    /// Saves the procedure and plans the 25 photo sessions from it.
+    func saveSetup(opDate: LocalDate, technique: String, grafts: Int?, zones: [String]) async throws {
+        guard let client, let patient else { throw BackendError.notConfigured }
+        let created: IdRow = try await client.from("procedures")
+            .insert(NewProcedure(patient_id: patient.id, op_date: opDate.iso, technique: technique, grafts: grafts, zones: zones), returning: .representation)
+            .select("id")
+            .single()
+            .execute()
+            .value
+        let sessions = ShotSchedule.shots(opDate: opDate).map {
+            NewSession(patient_id: patient.id, procedure_id: created.id, planned_day: $0.day, due_date: $0.due.iso)
+        }
+        try await client.from("photo_sessions").insert(sessions).execute()
+        await refresh()
+    }
+
+    // MARK: - Account deletion (guideline 5.1.1(v))
+
+    /// Deletes the account on the server: photos, records and sign-in. Only anonymous counts remain.
+    func deleteAccount() async throws {
+        guard let client, let origin = AppConfig.webOrigin else { throw BackendError.notConfigured }
+        let session = try await client.auth.session
+        var request = URLRequest(url: origin.appendingPathComponent("api/account/delete"))
+        request.httpMethod = "POST"
+        request.setValue("Bearer \(session.accessToken)", forHTTPHeaderField: "Authorization")
+        let (_, response) = try await URLSession.shared.data(for: request)
+        guard (response as? HTTPURLResponse)?.statusCode == 204 else { throw BackendError.deleteFailed }
+        try? await client.auth.signOut()
+        forgetInvite()
+        clear()
+        phase = .signedOut
+    }
+}
