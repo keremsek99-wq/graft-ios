@@ -1,0 +1,388 @@
+{
+  "review": "KLİNİK ONAYI GEREKLİ",
+  "version": "2026-12-04",
+  "phases": [
+    {
+      "key": "first_days",
+      "fromDay": 0,
+      "toDay": 3,
+      "name": {
+        "en": "First days: swelling and scabs",
+        "tr": "İlk günler: şişlik ve kabuk"
+      },
+      "cards": {
+        "do": {
+          "en": "Sleep with your head raised on two pillows.",
+          "tr": "Başın iki yastıkla yüksekte uyu."
+        },
+        "dont": {
+          "en": "Don't touch, scratch or wet the grafts.",
+          "tr": "Greftlere dokunma, kaşıma, ıslatma."
+        },
+        "normal": {
+          "en": "Swelling on the forehead that moves down toward the eyes.",
+          "tr": "Alında başlayıp gözlere doğru inen şişlik."
+        }
+      }
+    },
+    {
+      "key": "washing",
+      "fromDay": 4,
+      "toDay": 10,
+      "name": {
+        "en": "Washing: scabs come off",
+        "tr": "Yıkama: kabuklar dökülüyor"
+      },
+      "cards": {
+        "do": {
+          "en": "Wash as your clinic showed you. Pat dry, no rubbing.",
+          "tr": "Kliniğin gösterdiği gibi yıka. Tamponla kurula, ovma."
+        },
+        "dont": {
+          "en": "No hats that press on the grafts, no direct sun.",
+          "tr": "Greftlere baskı yapan şapka yok, doğrudan güneş yok."
+        },
+        "normal": {
+          "en": "Scabs loosening and falling off with washing.",
+          "tr": "Yıkamayla gevşeyip dökülen kabuklar."
+        }
+      }
+    },
+    {
+      "key": "shedding",
+      "fromDay": 11,
+      "toDay": 55,
+      "name": {
+        "en": "Shedding: grafted hairs fall out",
+        "tr": "Şok dökülme: ekilen saçlar dökülüyor"
+      },
+      "cards": {
+        "do": {
+          "en": "Keep washing gently with the clinic's shampoo.",
+          "tr": "Kliniğin şampuanıyla nazikçe yıkamaya devam et."
+        },
+        "dont": {
+          "en": "No swimming, sauna or heavy workouts yet.",
+          "tr": "Henüz havuz, sauna ve ağır spor yok."
+        },
+        "normal": {
+          "en": "Some grafted hairs shed. The roots stay; regrowth starts around month 3.",
+          "tr": "Ekilen saçların bir kısmı döküldü. Kökler yerinde; çıkış 3. ay civarı başlar."
+        }
+      }
+    },
+    {
+      "key": "resting",
+      "fromDay": 56,
+      "toDay": 89,
+      "name": {
+        "en": "Resting: the quiet months",
+        "tr": "Dinlenme: sessiz aylar"
+      },
+      "cards": {
+        "do": {
+          "en": "Keep taking your monthly photos, even if nothing seems to change.",
+          "tr": "Değişim görünmese de aylık fotoğrafları çekmeye devam et."
+        },
+        "dont": {
+          "en": "Don't judge the result yet. This phase looks thinner for everyone.",
+          "tr": "Sonucu henüz yargılama. Bu dönem herkeste seyrek görünür."
+        },
+        "normal": {
+          "en": "The area can look thinner than before the procedure.",
+          "tr": "Bölge operasyon öncesinden bile seyrek görünebilir."
+        }
+      }
+    },
+    {
+      "key": "first_growth",
+      "fromDay": 90,
+      "toDay": 149,
+      "name": {
+        "en": "First growth",
+        "tr": "İlk çıkış"
+      },
+      "cards": {
+        "do": {
+          "en": "Compare your photos month to month, not day to day.",
+          "tr": "Fotoğraflarını günlük değil, aydan aya karşılaştır."
+        },
+        "dont": {
+          "en": "Don't pick at small pimples; tell your clinic if they spread.",
+          "tr": "Küçük sivilceleri sıkma; yayılırsa kliniğine yaz."
+        },
+        "normal": {
+          "en": "Thin, fine hairs appear first and can grow unevenly.",
+          "tr": "Önce ince, cılız teller çıkar ve düzensiz uzayabilir."
+        }
+      }
+    },
+    {
+      "key": "thickening",
+      "fromDay": 150,
+      "toDay": 239,
+      "name": {
+        "en": "Thickening: around month 6",
+        "tr": "Kalınlaşma: 6. ay civarı"
+      },
+      "cards": {
+        "do": {
+          "en": "Your 6-month check-in is a good time to ask questions.",
+          "tr": "6. ay görüşmesi soru sormak için iyi bir an."
+        },
+        "dont": {
+          "en": "Don't compare yourself with other people's timelines.",
+          "tr": "Kendini başkalarının sürecine göre kıyaslama."
+        },
+        "normal": {
+          "en": "Hairs get thicker and darker; density keeps changing.",
+          "tr": "Teller kalınlaşır ve koyulaşır; yoğunluk değişmeye devam eder."
+        }
+      }
+    },
+    {
+      "key": "maturing",
+      "fromDay": 240,
+      "toDay": 329,
+      "name": {
+        "en": "Maturing: around month 9",
+        "tr": "Olgunlaşma: 9. ay civarı"
+      },
+      "cards": {
+        "do": {
+          "en": "Try styling your hair the way you'd like to wear it.",
+          "tr": "Saçına istediğin şekli vermeyi dene."
+        },
+        "dont": {
+          "en": "Don't skip the monthly photo. Month 12 needs month 9.",
+          "tr": "Aylık fotoğrafı atlama. 12. ay için 9. ay gerekli."
+        },
+        "normal": {
+          "en": "Most of the visible change has happened by now.",
+          "tr": "Görünür değişimin büyük kısmı tamamlanmıştır."
+        }
+      }
+    },
+    {
+      "key": "final",
+      "fromDay": 330,
+      "toDay": 365,
+      "name": {
+        "en": "Month 12: your result",
+        "tr": "12. ay: sonuç"
+      },
+      "cards": {
+        "do": {
+          "en": "Take your final photos in the same light as month 0.",
+          "tr": "Son fotoğrafları Ay 0'daki ışıkta çek."
+        },
+        "dont": {
+          "en": "Don't delete the app before saving your video.",
+          "tr": "Videonu kaydetmeden uygulamayı silme."
+        },
+        "normal": {
+          "en": "Some areas can keep improving after month 12.",
+          "tr": "Bazı bölgeler 12. aydan sonra da gelişebilir."
+        }
+      }
+    }
+  ],
+  "symptoms": [
+    {
+      "key": "swelling",
+      "type": "normal",
+      "fromDay": 0,
+      "toDay": 7,
+      "label": {
+        "en": "Swelling on the forehead or around the eyes",
+        "tr": "Alında veya göz çevresinde şişlik"
+      },
+      "explanation": {
+        "en": "Common in the first week and usually gone by day 7.",
+        "tr": "İlk haftada sık görülür, genellikle 7. güne kadar geçer."
+      }
+    },
+    {
+      "key": "scabs",
+      "type": "normal",
+      "fromDay": 0,
+      "toDay": 14,
+      "label": {
+        "en": "Scabs on the grafted area",
+        "tr": "Ekim bölgesinde kabuklar"
+      },
+      "explanation": {
+        "en": "They loosen with washing and fall off within about two weeks.",
+        "tr": "Yıkamayla gevşer ve yaklaşık iki haftada dökülür."
+      }
+    },
+    {
+      "key": "mild_redness",
+      "type": "normal",
+      "fromDay": 0,
+      "toDay": 60,
+      "label": {
+        "en": "Mild redness that isn't spreading",
+        "tr": "Yayılmayan hafif kızarıklık"
+      },
+      "explanation": {
+        "en": "Fades slowly over the first weeks.",
+        "tr": "İlk haftalar boyunca yavaşça solar."
+      }
+    },
+    {
+      "key": "donor_tightness",
+      "type": "normal",
+      "fromDay": 0,
+      "toDay": 30,
+      "label": {
+        "en": "Tightness at the back of the head",
+        "tr": "Ense bölgesinde gerginlik"
+      },
+      "explanation": {
+        "en": "The donor area often feels tight while it heals.",
+        "tr": "Donör bölge iyileşirken sık sık gergin hissedilir."
+      }
+    },
+    {
+      "key": "itching",
+      "type": "normal",
+      "fromDay": 3,
+      "toDay": 60,
+      "label": {
+        "en": "Itchy scalp",
+        "tr": "Kafa derisinde kaşıntı"
+      },
+      "explanation": {
+        "en": "A sign of healing. Don't scratch; ask your clinic what helps.",
+        "tr": "İyileşme belirtisi. Kaşıma; neyin iyi geldiğini kliniğine sor."
+      }
+    },
+    {
+      "key": "numbness",
+      "type": "normal",
+      "fromDay": 0,
+      "toDay": 120,
+      "label": {
+        "en": "Numbness on the scalp",
+        "tr": "Kafa derisinde uyuşukluk"
+      },
+      "explanation": {
+        "en": "Feeling usually comes back over a few months.",
+        "tr": "His genellikle birkaç ay içinde geri gelir."
+      }
+    },
+    {
+      "key": "shedding",
+      "type": "normal",
+      "fromDay": 11,
+      "toDay": 60,
+      "label": {
+        "en": "Grafted hairs falling out",
+        "tr": "Ekilen saçların dökülmesi"
+      },
+      "explanation": {
+        "en": "Between weeks 2 and 8 most grafted hairs shed. The roots stay under the skin and regrow from around month 3.",
+        "tr": "2. ile 8. hafta arasında ekilen saçların çoğu dökülür. Kökler deri altında kalır ve 3. ay civarı yeniden çıkar."
+      }
+    },
+    {
+      "key": "pimples",
+      "type": "normal",
+      "fromDay": 14,
+      "toDay": 120,
+      "label": {
+        "en": "Small pimples near the grafts",
+        "tr": "Greftlerin yanında küçük sivilceler"
+      },
+      "explanation": {
+        "en": "Often appear as new hairs push through. Tell your clinic if they spread or hurt.",
+        "tr": "Yeni teller çıkarken sık görülür. Yayılır veya ağrırsa kliniğine yaz."
+      }
+    },
+    {
+      "key": "fever",
+      "type": "flag",
+      "fromDay": 0,
+      "toDay": 365,
+      "label": {
+        "en": "Fever above 38 °C",
+        "tr": "38 °C üstü ateş"
+      },
+      "explanation": {
+        "en": "Write to your clinic now.",
+        "tr": "Hemen kliniğine yaz."
+      }
+    },
+    {
+      "key": "spreading_redness",
+      "type": "flag",
+      "fromDay": 0,
+      "toDay": 365,
+      "label": {
+        "en": "Redness or warmth that keeps spreading",
+        "tr": "Yayılan kızarıklık veya sıcaklık"
+      },
+      "explanation": {
+        "en": "Write to your clinic now.",
+        "tr": "Hemen kliniğine yaz."
+      }
+    },
+    {
+      "key": "discharge",
+      "type": "flag",
+      "fromDay": 0,
+      "toDay": 365,
+      "label": {
+        "en": "Yellow discharge or a bad smell",
+        "tr": "Sarı akıntı veya kötü koku"
+      },
+      "explanation": {
+        "en": "Write to your clinic now.",
+        "tr": "Hemen kliniğine yaz."
+      }
+    },
+    {
+      "key": "severe_pain",
+      "type": "flag",
+      "fromDay": 0,
+      "toDay": 365,
+      "label": {
+        "en": "Severe pain painkillers don't ease",
+        "tr": "Ağrı kesiciyle geçmeyen şiddetli ağrı"
+      },
+      "explanation": {
+        "en": "Write to your clinic now.",
+        "tr": "Hemen kliniğine yaz."
+      }
+    },
+    {
+      "key": "bleeding",
+      "type": "flag",
+      "fromDay": 0,
+      "toDay": 365,
+      "label": {
+        "en": "Bleeding that doesn't stop with gentle pressure",
+        "tr": "Hafif baskıyla durmayan kanama"
+      },
+      "explanation": {
+        "en": "Write to your clinic now.",
+        "tr": "Hemen kliniğine yaz."
+      }
+    },
+    {
+      "key": "painful_lump",
+      "type": "flag",
+      "fromDay": 0,
+      "toDay": 365,
+      "label": {
+        "en": "A painful, growing lump",
+        "tr": "Ağrılı, büyüyen şişlik"
+      },
+      "explanation": {
+        "en": "Write to your clinic now.",
+        "tr": "Hemen kliniğine yaz."
+      }
+    }
+  ]
+}

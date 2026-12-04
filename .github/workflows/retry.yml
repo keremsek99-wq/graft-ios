@@ -1,0 +1,33 @@
+name: Retry
+
+# GitHub sometimes cancels a macOS job before any step runs ("not acquired by Runner"). Nothing in the
+# code can fix that, so this starts the run again, up to three attempts in all.
+on:
+  workflow_run:
+    workflows: [CI, TestFlight]
+    types: [completed]
+
+permissions:
+  actions: write
+
+jobs:
+  rerun:
+    if: github.event.workflow_run.conclusion != 'success' && github.event.workflow_run.run_attempt < 3
+    runs-on: ubuntu-latest
+    steps:
+      - name: Start again only if no step ever ran
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN: ${{ github.event.workflow_run.id }}
+          ATTEMPT: ${{ github.event.workflow_run.run_attempt }}
+        run: |
+          set -euo pipefail
+          never_started="$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${RUN}/attempts/${ATTEMPT}/jobs" \
+            --jq '[.jobs[] | select(.conclusion == "cancelled" and (.steps | length) == 0)] | length')"
+          if [ "${never_started}" -eq 0 ]; then
+            echo "A step ran, so this was a real result. Leaving it."
+            exit 0
+          fi
+          echo "${never_started} job(s) never got a runner. Waiting three minutes, then starting again."
+          sleep 180
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/actions/runs/${RUN}/rerun"

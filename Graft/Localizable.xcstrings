@@ -1,0 +1,127 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "Day %lld / 365": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gün %lld / 365"
+          }
+        }
+      }
+    },
+    "Do": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yap"
+          }
+        }
+      }
+    },
+    "Don't": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yapma"
+          }
+        }
+      }
+    },
+    "In 12 months, you'll have a video of your own change.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "12 ay sonra elinde kendi değişim videon olacak."
+          }
+        }
+      }
+    },
+    "Normal right now": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Şu an normal olan"
+          }
+        }
+      }
+    },
+    "See a sample day": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Örnek bir güne bak"
+          }
+        }
+      }
+    },
+    "The guide could not be loaded.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rehber yüklenemedi."
+          }
+        }
+      }
+    },
+    "Week %lld of 52": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "52 haftanın %lld. haftası"
+          }
+        }
+      }
+    },
+    "You'll need an invite or code from your clinic to start.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Başlamak için kliniğinden bir davet ya da kod alman gerekiyor."
+          }
+        }
+      }
+    },
+    "Your clinic gives you GRAFT: a day-by-day guide and a photo diary taken from the same angle every time.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GRAFT'ı sana kliniğin veriyor: gün gün bir rehber ve her seferinde aynı açıdan çekilen bir fotoğraf günlüğü."
+          }
+        }
+      }
+    },
+    "Your clinic's instructions come first.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kliniğinizin talimatı önceliklidir."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
