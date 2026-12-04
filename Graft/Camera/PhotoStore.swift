@@ -70,6 +70,11 @@ final class PhotoStore {
         try? writeIndex()
     }
 
+    func markAllNotUploaded() {
+        for i in photos.indices { photos[i].uploaded = false }
+        try? writeIndex()
+    }
+
     func data(_ photo: StoredPhoto) -> Data? {
         try? Data(contentsOf: folder.appendingPathComponent(photo.file))
     }

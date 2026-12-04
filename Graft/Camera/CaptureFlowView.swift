@@ -210,6 +210,7 @@ struct CaptureFlowView: View {
         } else {
             camera.stop()
             await backend.markTaken(sessionId: sessionId)
+            await backend.uploadPendingPhotos()
             onFinish()
         }
     }

@@ -214,6 +214,9 @@ struct SettingsView: View {
                 Section("Your clinic") { Text(clinic.name) }
             }
             Section {
+                NavigationLink("Consents") { ConsentsView() }
+            }
+            Section {
                 Button("Sign out") { Task { await backend.signOut() } }
             }
             Section {
