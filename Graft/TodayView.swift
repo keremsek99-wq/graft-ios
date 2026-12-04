@@ -6,6 +6,12 @@ struct TodayView: View {
     let engine: PhaseEngine
     let opDate: LocalDate
     let today: LocalDate
+    /// Shown under the day count once the patient is linked to a clinic.
+    var clinicName: String? = nil
+    /// Photo day: whether photos are due now, and when the next ones are.
+    var photosDue: Bool = false
+    var nextPhotoDate: LocalDate? = nil
+    var onTakePhotos: (() -> Void)? = nil
 
     @Environment(\.locale) private var locale
 
@@ -22,6 +28,32 @@ struct TodayView: View {
                         .foregroundStyle(Theme.ink)
                     Text(phase.name.text(language))
                         .font(.headline)
+                        .foregroundStyle(Theme.ink2)
+                    if let clinicName {
+                        Text("With \(clinicName)")
+                            .font(.footnote)
+                            .foregroundStyle(Theme.ink2)
+                    }
+                }
+                if let onTakePhotos, photosDue {
+                    Button(action: onTakePhotos) {
+                        HStack {
+                            VStack(alignment: .leading, spacing: 4) {
+                                Text("Photo day").font(.headline)
+                                Text("A minute, same place and light as last time.").font(.footnote)
+                            }
+                            Spacer()
+                            Image(systemName: "camera.fill")
+                        }
+                        .padding(16)
+                        .frame(maxWidth: .infinity)
+                        .foregroundStyle(.white)
+                        .background(Theme.accent, in: RoundedRectangle(cornerRadius: 18))
+                    }
+                    .buttonStyle(.plain)
+                } else if let nextPhotoDate {
+                    Text("Next photos: \(nextPhotoDate.dotted)")
+                        .font(.footnote)
                         .foregroundStyle(Theme.ink2)
                 }
                 JourneyStrip(day: day)
