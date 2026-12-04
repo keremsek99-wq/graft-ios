@@ -56,6 +56,24 @@ struct OverrideRow: Decodable {
     }
 }
 
+struct SessionRow: Decodable, Hashable, Identifiable {
+    let id: String
+    let plannedDay: Int
+    let dueDate: String
+    let takenAt: String?
+
+    enum CodingKeys: String, CodingKey {
+        case id
+        case plannedDay = "planned_day"
+        case dueDate = "due_date"
+        case takenAt = "taken_at"
+    }
+}
+
+struct TakenUpdate: Encodable {
+    let taken_at: String
+}
+
 struct IdRow: Decodable {
     let id: String
 }

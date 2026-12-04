@@ -7,6 +7,7 @@ struct RootView: View {
     @Environment(Backend.self) private var backend
     @State private var showingSample = false
     @State private var showingSignIn = false
+    @State private var capturing: SessionRow?
     private let content: GuideContent? = try? GuideContent.bundled()
 
     var body: some View {
@@ -30,7 +31,10 @@ struct RootView: View {
                             engine: PhaseEngine(content: content.applying(backend.overrides)),
                             opDate: opDate,
                             today: LocalDate.today(),
-                            clinicName: backend.clinic?.name
+                            clinicName: backend.clinic?.name,
+                            photosDue: backend.sessionDueNow != nil,
+                            nextPhotoDate: backend.nextSession.flatMap { LocalDate(iso: $0.dueDate) },
+                            onTakePhotos: { capturing = backend.sessionDueNow }
                         )
                         .toolbar {
                             NavigationLink { SettingsView() } label: { Image(systemName: "gearshape") }
@@ -51,6 +55,14 @@ struct RootView: View {
             }
             .navigationDestination(isPresented: $showingSignIn) {
                 SignInView()
+            }
+            .navigationDestination(item: $capturing) { session in
+                CaptureFlowView(
+                    day: session.plannedDay,
+                    sessionId: session.id,
+                    angles: PhotoPlan.angles(zones: backend.procedure?.zones ?? []),
+                    onFinish: { capturing = nil }
+                )
             }
         }
         .tint(accent)
