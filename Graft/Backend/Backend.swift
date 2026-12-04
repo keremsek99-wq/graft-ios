@@ -227,6 +227,13 @@ final class Backend {
         _ = try? await client.from("engagement_events").insert(NewEvent(patient_id: patient.id, kind: kind.rawValue)).execute()
     }
 
+    /// A red-flag symptom the patient tapped: the clinic sees it in its "needs attention" list.
+    /// It records the symptom only, never a diagnosis.
+    func reportFlag(_ symptomKey: String) async {
+        guard let client, let patient else { return }
+        _ = try? await client.from("alerts").insert(NewAlert(patient_id: patient.id, symptom: symptomKey)).execute()
+    }
+
     /// Records that the photos were taken. The date goes to the clinic; the photos do not.
     func markTaken(sessionId: String) async {
         guard let client else { return }

@@ -118,6 +118,11 @@ struct NewEvent: Encodable {
     let kind: String
 }
 
+struct NewAlert: Encodable {
+    let patient_id: String
+    let symptom: String
+}
+
 struct TakenUpdate: Encodable {
     let taken_at: String
 }
