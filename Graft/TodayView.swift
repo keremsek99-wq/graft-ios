@@ -6,6 +6,8 @@ struct TodayView: View {
     let engine: PhaseEngine
     let opDate: LocalDate
     let today: LocalDate
+    /// Shown under the day count once the patient is linked to a clinic.
+    var clinicName: String? = nil
 
     @Environment(\.locale) private var locale
 
@@ -23,6 +25,11 @@ struct TodayView: View {
                     Text(phase.name.text(language))
                         .font(.headline)
                         .foregroundStyle(Theme.ink2)
+                    if let clinicName {
+                        Text("With \(clinicName)")
+                            .font(.footnote)
+                            .foregroundStyle(Theme.ink2)
+                    }
                 }
                 JourneyStrip(day: day)
                     .frame(height: 72)
