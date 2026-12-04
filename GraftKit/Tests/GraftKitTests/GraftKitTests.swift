@@ -199,3 +199,36 @@ final class ConsentTests: XCTestCase {
         XCTAssertEqual(ConsentCatalog.sha256("abc"), "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad")
     }
 }
+
+final class TimelapseTests: XCTestCase {
+    func testHoldThenCrossFadeThenEnd() {
+        let s = TimelapseSchedule(count: 3, targetSeconds: 3)
+        XCTAssertEqual(s.hold, 0.6, accuracy: 1e-9)
+        XCTAssertEqual(s.fade, 0.4, accuracy: 1e-9)
+        XCTAssertEqual(s.frame(at: 0.3), .init(index: 0, next: nil, mix: 0))
+        let mid = s.frame(at: 0.8)
+        XCTAssertEqual(mid.index, 0)
+        XCTAssertEqual(mid.next, 1)
+        XCTAssertEqual(mid.mix, 0.5, accuracy: 1e-9)
+        XCTAssertEqual(s.labelIndex(at: 0.75), 0)
+        XCTAssertEqual(s.labelIndex(at: 0.85), 1)
+        XCTAssertEqual(s.frame(at: s.duration - 0.01).index, 2)
+        XCTAssertEqual(s.duration, 2 * 1.0 + 0.6 + 1.5, accuracy: 1e-9)
+    }
+
+    func testPaceStaysWatchable() {
+        let year = TimelapseSchedule(count: 25)
+        XCTAssertEqual(year.step, 0.6, accuracy: 1e-9)
+        XCTAssertEqual(TimelapseSchedule(count: 2).step, 1.5, accuracy: 1e-9)
+        XCTAssertEqual(TimelapseSchedule(count: 1).frame(at: 5), .init(index: 0, next: nil, mix: 0))
+    }
+
+    func testLabels() {
+        XCTAssertTrue(TimelapseLabel.usesDays(10))
+        XCTAssertFalse(TimelapseLabel.usesDays(28))
+        XCTAssertEqual(TimelapseLabel.month(forDay: 244), 8)
+        XCTAssertEqual(TimelapseLabel.month(forDay: 365), 12)
+        XCTAssertEqual(TimelapseFormat.portrait.height, 1920)
+        XCTAssertEqual(TimelapseFormat.square.height, 1080)
+    }
+}

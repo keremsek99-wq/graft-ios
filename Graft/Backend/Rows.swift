@@ -105,6 +105,19 @@ struct NewPhoto: Encodable {
     let aligned: Bool
 }
 
+/// Product metrics for the clinic's reports. Never health data.
+enum EngagementKind: String {
+    case reviewLinkClick = "review_link_click"
+    case whatsappOpen = "whatsapp_open"
+    case normalCheck = "normal_check"
+    case timelapseExport = "timelapse_export"
+}
+
+struct NewEvent: Encodable {
+    let patient_id: String
+    let kind: String
+}
+
 struct TakenUpdate: Encodable {
     let taken_at: String
 }

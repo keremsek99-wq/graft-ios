@@ -221,6 +221,12 @@ final class Backend {
         }
     }
 
+    /// Counts a product event for the clinic's reports (no health data, cleared from the patient on deletion).
+    func track(_ kind: EngagementKind) async {
+        guard let client, let patient else { return }
+        _ = try? await client.from("engagement_events").insert(NewEvent(patient_id: patient.id, kind: kind.rawValue)).execute()
+    }
+
     /// Records that the photos were taken. The date goes to the clinic; the photos do not.
     func markTaken(sessionId: String) async {
         guard let client else { return }
