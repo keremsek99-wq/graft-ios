@@ -46,6 +46,8 @@
 	<string>$(GRAFT_SUPABASE_URL)</string>
 	<key>GraftWebOrigin</key>
 	<string>$(GRAFT_WEB_ORIGIN)</string>
+	<key>NSCameraUsageDescription</key>
+	<string>GRAFT takes your progress photos from the same angle each time. They stay on your iPhone unless you agree to share them with your clinic.</string>
 	<key>ITSAppUsesNonExemptEncryption</key>
 	<false/>
 	<key>LSRequiresIPhoneOS</key>

@@ -42,6 +42,7 @@ final class Backend {
     private(set) var clinic: ClinicRow?
     private(set) var procedure: ProcedureRow?
     private(set) var overrides: [ContentOverride] = []
+    private(set) var sessions: [SessionRow] = []
     /// An invite token from a link, kept until it is redeemed.
     private(set) var pendingInvite: String?
 
@@ -103,6 +104,15 @@ final class Backend {
                 .execute()
                 .value) ?? []
             overrides = rows.map { ContentOverride(contentKey: $0.contentKey, language: $0.language, body: $0.body) }
+            if let procedure {
+                sessions = (try? await client.from("photo_sessions")
+                    .select("id, planned_day, due_date, taken_at")
+                    .eq("procedure_id", value: procedure.id)
+                    .order("planned_day")
+                    .execute()
+                    .value) ?? []
+                Reminders.schedule(sessions)
+            }
             phase = procedure == nil ? .needsSetup : .ready
         } catch {
             // Keep whatever we had; a later refresh retries. A signed-out session lands here too.
@@ -115,6 +125,35 @@ final class Backend {
         clinic = nil
         procedure = nil
         overrides = []
+        sessions = []
+    }
+
+    // MARK: - Photo sessions
+
+    /// The session to photograph now: the earliest untaken one that is due, or missed by up to two days.
+    var sessionDueNow: SessionRow? {
+        let today = LocalDate.today()
+        return sessions.first { s in
+            guard s.takenAt == nil, let due = LocalDate(iso: s.dueDate) else { return false }
+            let late = today.days(since: due)
+            return late >= 0 && late <= ShotSchedule.missedGraceDays
+        }
+    }
+
+    var nextSession: SessionRow? {
+        let today = LocalDate.today()
+        return sessions.first { s in
+            guard s.takenAt == nil, let due = LocalDate(iso: s.dueDate) else { return false }
+            return due >= today
+        }
+    }
+
+    /// Records that the photos were taken. The date goes to the clinic; the photos do not.
+    func markTaken(sessionId: String) async {
+        guard let client else { return }
+        let now = ISO8601DateFormatter().string(from: Date())
+        _ = try? await client.from("photo_sessions").update(TakenUpdate(taken_at: now)).eq("id", value: sessionId).execute()
+        await refresh()
     }
 
     // MARK: - Sign-in
@@ -187,6 +226,7 @@ final class Backend {
             NewSession(patient_id: patient.id, procedure_id: created.id, planned_day: $0.day, due_date: $0.due.iso)
         }
         try await client.from("photo_sessions").insert(sessions).execute()
+        await Reminders.requestPermission()
         await refresh()
     }
 
@@ -203,6 +243,8 @@ final class Backend {
         guard (response as? HTTPURLResponse)?.statusCode == 204 else { throw BackendError.deleteFailed }
         try? await client.auth.signOut()
         forgetInvite()
+        PhotoStore.shared.deleteAll()
+        Reminders.clear()
         clear()
         phase = .signedOut
     }
