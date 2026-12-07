@@ -1,6 +1,6 @@
 {
   "review": "KLİNİK ONAYI GEREKLİ",
-  "version": "2026-12-04",
+  "version": "2026-12-07",
   "phases": [
     {
       "key": "first_days",
@@ -8,20 +8,36 @@
       "toDay": 3,
       "name": {
         "en": "First days: swelling and scabs",
-        "tr": "İlk günler: şişlik ve kabuk"
+        "tr": "İlk günler: şişlik ve kabuk",
+        "de": "Erste Tage: Schwellung und Krusten",
+        "es": "Primeros días: hinchazón y costras",
+        "fr": "Premiers jours : gonflement et croûtes",
+        "ar": "الأيام الأولى: التورّم والقشور"
       },
       "cards": {
         "do": {
           "en": "Sleep with your head raised on two pillows.",
-          "tr": "Başın iki yastıkla yüksekte uyu."
+          "tr": "Başın iki yastıkla yüksekte uyu.",
+          "de": "Schlafen Sie mit erhöhtem Kopf auf zwei Kissen.",
+          "es": "Duerme con la cabeza elevada sobre dos almohadas.",
+          "fr": "Dormez la tête surélevée sur deux oreillers.",
+          "ar": "نَم ورأسك مرفوع على وسادتين."
         },
         "dont": {
           "en": "Don't touch, scratch or wet the grafts.",
-          "tr": "Greftlere dokunma, kaşıma, ıslatma."
+          "tr": "Greftlere dokunma, kaşıma, ıslatma.",
+          "de": "Die Grafts nicht berühren, kratzen oder nass machen.",
+          "es": "No toques, rasques ni mojes los injertos.",
+          "fr": "Ne touchez pas, ne grattez pas et ne mouillez pas les greffons.",
+          "ar": "لا تلمس البصيلات المزروعة ولا تحكّها ولا تبللها."
         },
         "normal": {
           "en": "Swelling on the forehead that moves down toward the eyes.",
-          "tr": "Alında başlayıp gözlere doğru inen şişlik."
+          "tr": "Alında başlayıp gözlere doğru inen şişlik.",
+          "de": "Schwellung an der Stirn, die in Richtung Augen wandert.",
+          "es": "Hinchazón en la frente que baja hacia los ojos.",
+          "fr": "Gonflement du front qui descend vers les yeux.",
+          "ar": "تورّم في الجبهة ينزل نحو العينين."
         }
       }
     },
@@ -31,20 +47,36 @@
       "toDay": 10,
       "name": {
         "en": "Washing: scabs come off",
-        "tr": "Yıkama: kabuklar dökülüyor"
+        "tr": "Yıkama: kabuklar dökülüyor",
+        "de": "Waschen: Krusten lösen sich",
+        "es": "Lavado: se caen las costras",
+        "fr": "Lavage : les croûtes tombent",
+        "ar": "الغسل: تساقط القشور"
       },
       "cards": {
         "do": {
           "en": "Wash as your clinic showed you. Pat dry, no rubbing.",
-          "tr": "Kliniğin gösterdiği gibi yıka. Tamponla kurula, ovma."
+          "tr": "Kliniğin gösterdiği gibi yıka. Tamponla kurula, ovma.",
+          "de": "Waschen Sie so, wie Ihre Klinik es Ihnen gezeigt hat. Trocken tupfen, nicht reiben.",
+          "es": "Lávate como te enseñó tu clínica. Seca a toques, sin frotar.",
+          "fr": "Lavez comme votre clinique vous l'a montré. Séchez en tamponnant, sans frotter.",
+          "ar": "اغسل كما أرتك عيادتك. جفّف بالتربيت دون فرك."
         },
         "dont": {
           "en": "No hats that press on the grafts, no direct sun.",
-          "tr": "Greftlere baskı yapan şapka yok, doğrudan güneş yok."
+          "tr": "Greftlere baskı yapan şapka yok, doğrudan güneş yok.",
+          "de": "Keine Mützen, die auf die Grafts drücken, keine direkte Sonne.",
+          "es": "Nada de gorros que presionen los injertos ni sol directo.",
+          "fr": "Pas de chapeau qui appuie sur les greffons, pas de soleil direct.",
+          "ar": "لا قبعات تضغط على البصيلات، ولا شمس مباشرة."
         },
         "normal": {
           "en": "Scabs loosening and falling off with washing.",
-          "tr": "Yıkamayla gevşeyip dökülen kabuklar."
+          "tr": "Yıkamayla gevşeyip dökülen kabuklar.",
+          "de": "Krusten, die sich beim Waschen lösen und abfallen.",
+          "es": "Costras que se aflojan y caen con el lavado.",
+          "fr": "Des croûtes qui se détachent et tombent au lavage.",
+          "ar": "قشور ترتخي وتتساقط مع الغسل."
         }
       }
     },
@@ -54,20 +86,36 @@
       "toDay": 55,
       "name": {
         "en": "Shedding: grafted hairs fall out",
-        "tr": "Şok dökülme: ekilen saçlar dökülüyor"
+        "tr": "Şok dökülme: ekilen saçlar dökülüyor",
+        "de": "Ausfall: transplantierte Haare fallen aus",
+        "es": "Caída: se cae el pelo implantado",
+        "fr": "Chute : les cheveux greffés tombent",
+        "ar": "التساقط: سقوط الشعر المزروع"
       },
       "cards": {
         "do": {
           "en": "Keep washing gently with the clinic's shampoo.",
-          "tr": "Kliniğin şampuanıyla nazikçe yıkamaya devam et."
+          "tr": "Kliniğin şampuanıyla nazikçe yıkamaya devam et.",
+          "de": "Waschen Sie weiterhin sanft mit dem Shampoo der Klinik.",
+          "es": "Sigue lavándote con suavidad con el champú de la clínica.",
+          "fr": "Continuez à laver délicatement avec le shampooing de la clinique.",
+          "ar": "واصل الغسل بلطف بشامبو العيادة."
         },
         "dont": {
           "en": "No swimming, sauna or heavy workouts yet.",
-          "tr": "Henüz havuz, sauna ve ağır spor yok."
+          "tr": "Henüz havuz, sauna ve ağır spor yok.",
+          "de": "Noch kein Schwimmen, keine Sauna und kein intensiver Sport.",
+          "es": "Todavía nada de piscina, sauna ni ejercicio intenso.",
+          "fr": "Pas encore de natation, de sauna ni de sport intense.",
+          "ar": "لا سباحة ولا ساونا ولا تمارين شاقة بعد."
         },
         "normal": {
           "en": "Some grafted hairs shed. The roots stay; regrowth starts around month 3.",
-          "tr": "Ekilen saçların bir kısmı döküldü. Kökler yerinde; çıkış 3. ay civarı başlar."
+          "tr": "Ekilen saçların bir kısmı döküldü. Kökler yerinde; çıkış 3. ay civarı başlar.",
+          "de": "Ein Teil der transplantierten Haare fällt aus. Die Wurzeln bleiben; das Nachwachsen beginnt um den 3. Monat.",
+          "es": "Parte del pelo implantado se cae. Las raíces se quedan; el crecimiento empieza hacia el mes 3.",
+          "fr": "Une partie des cheveux greffés tombe. Les racines restent ; la repousse commence vers le 3e mois.",
+          "ar": "يتساقط جزء من الشعر المزروع. تبقى الجذور، ويبدأ النمو من جديد نحو الشهر الثالث."
         }
       }
     },
@@ -77,20 +125,36 @@
       "toDay": 89,
       "name": {
         "en": "Resting: the quiet months",
-        "tr": "Dinlenme: sessiz aylar"
+        "tr": "Dinlenme: sessiz aylar",
+        "de": "Ruhephase: die stillen Monate",
+        "es": "Reposo: los meses tranquilos",
+        "fr": "Repos : les mois calmes",
+        "ar": "الراحة: الأشهر الهادئة"
       },
       "cards": {
         "do": {
           "en": "Keep taking your monthly photos, even if nothing seems to change.",
-          "tr": "Değişim görünmese de aylık fotoğrafları çekmeye devam et."
+          "tr": "Değişim görünmese de aylık fotoğrafları çekmeye devam et.",
+          "de": "Machen Sie weiter Ihre monatlichen Fotos, auch wenn sich scheinbar nichts ändert.",
+          "es": "Sigue haciendo tus fotos mensuales, aunque parezca que nada cambia.",
+          "fr": "Continuez vos photos mensuelles, même si rien ne semble changer.",
+          "ar": "واصل التقاط صورك الشهرية حتى لو بدا أن شيئًا لا يتغيّر."
         },
         "dont": {
           "en": "Don't judge the result yet. This phase looks thinner for everyone.",
-          "tr": "Sonucu henüz yargılama. Bu dönem herkeste seyrek görünür."
+          "tr": "Sonucu henüz yargılama. Bu dönem herkeste seyrek görünür.",
+          "de": "Beurteilen Sie das Ergebnis noch nicht. In dieser Phase wirkt es bei allen lichter.",
+          "es": "No juzgues aún el resultado. En esta fase el pelo se ve más escaso en todo el mundo.",
+          "fr": "Ne jugez pas encore le résultat. Cette phase paraît plus clairsemée chez tout le monde.",
+          "ar": "لا تحكم على النتيجة بعد. يبدو الشعر أخفّ عند الجميع في هذه المرحلة."
         },
         "normal": {
           "en": "The area can look thinner than before the procedure.",
-          "tr": "Bölge operasyon öncesinden bile seyrek görünebilir."
+          "tr": "Bölge operasyon öncesinden bile seyrek görünebilir.",
+          "de": "Der Bereich kann lichter aussehen als vor dem Eingriff.",
+          "es": "La zona puede verse con menos pelo que antes de la intervención.",
+          "fr": "La zone peut paraître plus clairsemée qu'avant l'intervention.",
+          "ar": "قد تبدو المنطقة أخفّ مما كانت قبل العملية."
         }
       }
     },
@@ -100,20 +164,36 @@
       "toDay": 149,
       "name": {
         "en": "First growth",
-        "tr": "İlk çıkış"
+        "tr": "İlk çıkış",
+        "de": "Erstes Wachstum",
+        "es": "Primer crecimiento",
+        "fr": "Première repousse",
+        "ar": "النمو الأول"
       },
       "cards": {
         "do": {
           "en": "Compare your photos month to month, not day to day.",
-          "tr": "Fotoğraflarını günlük değil, aydan aya karşılaştır."
+          "tr": "Fotoğraflarını günlük değil, aydan aya karşılaştır.",
+          "de": "Vergleichen Sie Ihre Fotos von Monat zu Monat, nicht von Tag zu Tag.",
+          "es": "Compara tus fotos de mes a mes, no de día a día.",
+          "fr": "Comparez vos photos d'un mois à l'autre, pas d'un jour à l'autre.",
+          "ar": "قارن صورك شهرًا بشهر، لا يومًا بيوم."
         },
         "dont": {
           "en": "Don't pick at small pimples; tell your clinic if they spread.",
-          "tr": "Küçük sivilceleri sıkma; yayılırsa kliniğine yaz."
+          "tr": "Küçük sivilceleri sıkma; yayılırsa kliniğine yaz.",
+          "de": "Drücken Sie kleine Pickel nicht aus; sagen Sie Ihrer Klinik Bescheid, wenn sie sich ausbreiten.",
+          "es": "No te toques los granitos; avisa a tu clínica si se extienden.",
+          "fr": "Ne touchez pas aux petits boutons ; prévenez votre clinique s'ils s'étendent.",
+          "ar": "لا تعبث بالبثور الصغيرة، وأبلغ عيادتك إذا انتشرت."
         },
         "normal": {
           "en": "Thin, fine hairs appear first and can grow unevenly.",
-          "tr": "Önce ince, cılız teller çıkar ve düzensiz uzayabilir."
+          "tr": "Önce ince, cılız teller çıkar ve düzensiz uzayabilir.",
+          "de": "Zuerst erscheinen dünne, feine Haare, die ungleichmäßig wachsen können.",
+          "es": "Primero salen pelos finos y débiles que pueden crecer de forma irregular.",
+          "fr": "Des cheveux fins apparaissent d'abord et peuvent pousser de façon irrégulière.",
+          "ar": "تظهر أولًا شعيرات رفيعة ودقيقة، وقد تنمو بشكل غير متساوٍ."
         }
       }
     },
@@ -123,20 +203,36 @@
       "toDay": 239,
       "name": {
         "en": "Thickening: around month 6",
-        "tr": "Kalınlaşma: 6. ay civarı"
+        "tr": "Kalınlaşma: 6. ay civarı",
+        "de": "Verdichtung: um den 6. Monat",
+        "es": "Engrosamiento: hacia el mes 6",
+        "fr": "Épaississement : vers le 6e mois",
+        "ar": "التكثّف: نحو الشهر السادس"
       },
       "cards": {
         "do": {
           "en": "Your 6-month check-in is a good time to ask questions.",
-          "tr": "6. ay görüşmesi soru sormak için iyi bir an."
+          "tr": "6. ay görüşmesi soru sormak için iyi bir an.",
+          "de": "Ihr 6-Monats-Termin ist ein guter Zeitpunkt für Fragen.",
+          "es": "Tu revisión de los 6 meses es un buen momento para preguntar.",
+          "fr": "Votre point des 6 mois est un bon moment pour poser vos questions.",
+          "ar": "متابعة الشهر السادس وقت مناسب لطرح الأسئلة."
         },
         "dont": {
           "en": "Don't compare yourself with other people's timelines.",
-          "tr": "Kendini başkalarının sürecine göre kıyaslama."
+          "tr": "Kendini başkalarının sürecine göre kıyaslama.",
+          "de": "Vergleichen Sie sich nicht mit dem Verlauf anderer.",
+          "es": "No te compares con los tiempos de otras personas.",
+          "fr": "Ne vous comparez pas au rythme des autres.",
+          "ar": "لا تقارن نفسك بمسار الآخرين."
         },
         "normal": {
           "en": "Hairs get thicker and darker; density keeps changing.",
-          "tr": "Teller kalınlaşır ve koyulaşır; yoğunluk değişmeye devam eder."
+          "tr": "Teller kalınlaşır ve koyulaşır; yoğunluk değişmeye devam eder.",
+          "de": "Die Haare werden dicker und dunkler; die Dichte verändert sich weiter.",
+          "es": "El pelo se vuelve más grueso y oscuro; la densidad sigue cambiando.",
+          "fr": "Les cheveux s'épaississent et foncent ; la densité continue d'évoluer.",
+          "ar": "يزداد الشعر سماكة وقتامة، وتستمر الكثافة في التغيّر."
         }
       }
     },
@@ -146,20 +242,36 @@
       "toDay": 329,
       "name": {
         "en": "Maturing: around month 9",
-        "tr": "Olgunlaşma: 9. ay civarı"
+        "tr": "Olgunlaşma: 9. ay civarı",
+        "de": "Reifung: um den 9. Monat",
+        "es": "Maduración: hacia el mes 9",
+        "fr": "Maturation : vers le 9e mois",
+        "ar": "النضج: نحو الشهر التاسع"
       },
       "cards": {
         "do": {
           "en": "Try styling your hair the way you'd like to wear it.",
-          "tr": "Saçına istediğin şekli vermeyi dene."
+          "tr": "Saçına istediğin şekli vermeyi dene.",
+          "de": "Probieren Sie, Ihre Haare so zu stylen, wie Sie sie tragen möchten.",
+          "es": "Prueba a peinarte como te gustaría llevarlo.",
+          "fr": "Essayez de coiffer vos cheveux comme vous aimeriez les porter.",
+          "ar": "جرّب تصفيف شعرك بالطريقة التي تحبها."
         },
         "dont": {
           "en": "Don't skip the monthly photo. Month 12 needs month 9.",
-          "tr": "Aylık fotoğrafı atlama. 12. ay için 9. ay gerekli."
+          "tr": "Aylık fotoğrafı atlama. 12. ay için 9. ay gerekli.",
+          "de": "Lassen Sie das Monatsfoto nicht aus. Monat 12 braucht Monat 9.",
+          "es": "No te saltes la foto mensual. El mes 12 necesita el mes 9.",
+          "fr": "Ne sautez pas la photo mensuelle. Le mois 12 a besoin du mois 9.",
+          "ar": "لا تتخطَّ الصورة الشهرية؛ صورة الشهر 12 تحتاج إلى صورة الشهر 9."
         },
         "normal": {
           "en": "Most of the visible change has happened by now.",
-          "tr": "Görünür değişimin büyük kısmı tamamlanmıştır."
+          "tr": "Görünür değişimin büyük kısmı tamamlanmıştır.",
+          "de": "Der größte Teil der sichtbaren Veränderung ist jetzt erfolgt.",
+          "es": "La mayor parte del cambio visible ya se ha producido.",
+          "fr": "L'essentiel du changement visible a déjà eu lieu.",
+          "ar": "حدث معظم التغيّر المرئي حتى الآن."
         }
       }
     },
@@ -169,20 +281,36 @@
       "toDay": 365,
       "name": {
         "en": "Month 12: your result",
-        "tr": "12. ay: sonuç"
+        "tr": "12. ay: sonuç",
+        "de": "Monat 12: Ihr Ergebnis",
+        "es": "Mes 12: tu resultado",
+        "fr": "Mois 12 : votre résultat",
+        "ar": "الشهر 12: نتيجتك"
       },
       "cards": {
         "do": {
           "en": "Take your final photos in the same light as month 0.",
-          "tr": "Son fotoğrafları Ay 0'daki ışıkta çek."
+          "tr": "Son fotoğrafları Ay 0'daki ışıkta çek.",
+          "de": "Machen Sie Ihre letzten Fotos im selben Licht wie in Monat 0.",
+          "es": "Haz tus fotos finales con la misma luz que en el mes 0.",
+          "fr": "Prenez vos dernières photos dans la même lumière qu'au mois 0.",
+          "ar": "التقط صورك الأخيرة في الإضاءة نفسها التي التقطت بها صور الشهر 0."
         },
         "dont": {
           "en": "Don't delete the app before saving your video.",
-          "tr": "Videonu kaydetmeden uygulamayı silme."
+          "tr": "Videonu kaydetmeden uygulamayı silme.",
+          "de": "Löschen Sie die App nicht, bevor Sie Ihr Video gesichert haben.",
+          "es": "No borres la app antes de guardar tu vídeo.",
+          "fr": "Ne supprimez pas l'app avant d'avoir enregistré votre vidéo.",
+          "ar": "لا تحذف التطبيق قبل حفظ الفيديو."
         },
         "normal": {
           "en": "Some areas can keep improving after month 12.",
-          "tr": "Bazı bölgeler 12. aydan sonra da gelişebilir."
+          "tr": "Bazı bölgeler 12. aydan sonra da gelişebilir.",
+          "de": "Manche Bereiche können sich auch nach Monat 12 noch verbessern.",
+          "es": "Algunas zonas pueden seguir mejorando después del mes 12.",
+          "fr": "Certaines zones peuvent continuer à s'améliorer après le mois 12.",
+          "ar": "قد تستمر بعض المناطق في التحسّن بعد الشهر 12."
         }
       }
     }
@@ -195,11 +323,19 @@
       "toDay": 7,
       "label": {
         "en": "Swelling on the forehead or around the eyes",
-        "tr": "Alında veya göz çevresinde şişlik"
+        "tr": "Alında veya göz çevresinde şişlik",
+        "de": "Schwellung an der Stirn oder um die Augen",
+        "es": "Hinchazón en la frente o alrededor de los ojos",
+        "fr": "Gonflement du front ou autour des yeux",
+        "ar": "تورّم في الجبهة أو حول العينين"
       },
       "explanation": {
         "en": "Common in the first week and usually gone by day 7.",
-        "tr": "İlk haftada sık görülür, genellikle 7. güne kadar geçer."
+        "tr": "İlk haftada sık görülür, genellikle 7. güne kadar geçer.",
+        "de": "In der ersten Woche häufig und meist bis Tag 7 verschwunden.",
+        "es": "Frecuente la primera semana; suele desaparecer hacia el día 7.",
+        "fr": "Fréquent la première semaine, il disparaît généralement vers le 7e jour.",
+        "ar": "شائع في الأسبوع الأول ويزول عادةً بحلول اليوم السابع."
       }
     },
     {
@@ -209,11 +345,19 @@
       "toDay": 14,
       "label": {
         "en": "Scabs on the grafted area",
-        "tr": "Ekim bölgesinde kabuklar"
+        "tr": "Ekim bölgesinde kabuklar",
+        "de": "Krusten im transplantierten Bereich",
+        "es": "Costras en la zona implantada",
+        "fr": "Croûtes sur la zone greffée",
+        "ar": "قشور في منطقة الزراعة"
       },
       "explanation": {
         "en": "They loosen with washing and fall off within about two weeks.",
-        "tr": "Yıkamayla gevşer ve yaklaşık iki haftada dökülür."
+        "tr": "Yıkamayla gevşer ve yaklaşık iki haftada dökülür.",
+        "de": "Sie lösen sich beim Waschen und fallen innerhalb von etwa zwei Wochen ab.",
+        "es": "Se aflojan con el lavado y se caen en unas dos semanas.",
+        "fr": "Elles se détachent au lavage et tombent en deux semaines environ.",
+        "ar": "ترتخي مع الغسل وتتساقط خلال أسبوعين تقريبًا."
       }
     },
     {
@@ -223,11 +367,19 @@
       "toDay": 60,
       "label": {
         "en": "Mild redness that isn't spreading",
-        "tr": "Yayılmayan hafif kızarıklık"
+        "tr": "Yayılmayan hafif kızarıklık",
+        "de": "Leichte Rötung, die sich nicht ausbreitet",
+        "es": "Enrojecimiento leve que no se extiende",
+        "fr": "Légère rougeur qui ne s'étend pas",
+        "ar": "احمرار خفيف لا ينتشر"
       },
       "explanation": {
         "en": "Fades slowly over the first weeks.",
-        "tr": "İlk haftalar boyunca yavaşça solar."
+        "tr": "İlk haftalar boyunca yavaşça solar.",
+        "de": "Verblasst langsam in den ersten Wochen.",
+        "es": "Se atenúa poco a poco durante las primeras semanas.",
+        "fr": "S'estompe lentement au cours des premières semaines.",
+        "ar": "يخفّ ببطء خلال الأسابيع الأولى."
       }
     },
     {
@@ -237,11 +389,19 @@
       "toDay": 30,
       "label": {
         "en": "Tightness at the back of the head",
-        "tr": "Ense bölgesinde gerginlik"
+        "tr": "Ense bölgesinde gerginlik",
+        "de": "Spannungsgefühl am Hinterkopf",
+        "es": "Tirantez en la nuca",
+        "fr": "Tiraillement à l'arrière de la tête",
+        "ar": "شدّ في مؤخرة الرأس"
       },
       "explanation": {
         "en": "The donor area often feels tight while it heals.",
-        "tr": "Donör bölge iyileşirken sık sık gergin hissedilir."
+        "tr": "Donör bölge iyileşirken sık sık gergin hissedilir.",
+        "de": "Der Entnahmebereich fühlt sich während der Heilung oft gespannt an.",
+        "es": "La zona donante suele notarse tirante mientras cicatriza.",
+        "fr": "La zone donneuse tiraille souvent pendant la cicatrisation.",
+        "ar": "غالبًا ما تشعر بشدّ في المنطقة المانحة أثناء التئامها."
       }
     },
     {
@@ -251,11 +411,19 @@
       "toDay": 60,
       "label": {
         "en": "Itchy scalp",
-        "tr": "Kafa derisinde kaşıntı"
+        "tr": "Kafa derisinde kaşıntı",
+        "de": "Juckende Kopfhaut",
+        "es": "Picor en el cuero cabelludo",
+        "fr": "Démangeaisons du cuir chevelu",
+        "ar": "حكّة في فروة الرأس"
       },
       "explanation": {
         "en": "A sign of healing. Don't scratch; ask your clinic what helps.",
-        "tr": "İyileşme belirtisi. Kaşıma; neyin iyi geldiğini kliniğine sor."
+        "tr": "İyileşme belirtisi. Kaşıma; neyin iyi geldiğini kliniğine sor.",
+        "de": "Ein Zeichen der Heilung. Nicht kratzen; fragen Sie Ihre Klinik, was hilft.",
+        "es": "Es señal de cicatrización. No te rasques; pregunta a tu clínica qué ayuda.",
+        "fr": "C'est un signe de cicatrisation. Ne grattez pas ; demandez à votre clinique ce qui soulage.",
+        "ar": "علامة على الالتئام. لا تحكّ، واسأل عيادتك عمّا يساعد."
       }
     },
     {
@@ -265,11 +433,19 @@
       "toDay": 120,
       "label": {
         "en": "Numbness on the scalp",
-        "tr": "Kafa derisinde uyuşukluk"
+        "tr": "Kafa derisinde uyuşukluk",
+        "de": "Taubheitsgefühl auf der Kopfhaut",
+        "es": "Entumecimiento del cuero cabelludo",
+        "fr": "Engourdissement du cuir chevelu",
+        "ar": "خدر في فروة الرأس"
       },
       "explanation": {
         "en": "Feeling usually comes back over a few months.",
-        "tr": "His genellikle birkaç ay içinde geri gelir."
+        "tr": "His genellikle birkaç ay içinde geri gelir.",
+        "de": "Das Gefühl kehrt meist innerhalb einiger Monate zurück.",
+        "es": "La sensibilidad suele volver en unos meses.",
+        "fr": "La sensibilité revient généralement en quelques mois.",
+        "ar": "يعود الإحساس عادةً خلال بضعة أشهر."
       }
     },
     {
@@ -279,11 +455,19 @@
       "toDay": 60,
       "label": {
         "en": "Grafted hairs falling out",
-        "tr": "Ekilen saçların dökülmesi"
+        "tr": "Ekilen saçların dökülmesi",
+        "de": "Ausfall transplantierter Haare",
+        "es": "Caída del pelo implantado",
+        "fr": "Chute des cheveux greffés",
+        "ar": "تساقط الشعر المزروع"
       },
       "explanation": {
         "en": "Between weeks 2 and 8 most grafted hairs shed. The roots stay under the skin and regrow from around month 3.",
-        "tr": "2. ile 8. hafta arasında ekilen saçların çoğu dökülür. Kökler deri altında kalır ve 3. ay civarı yeniden çıkar."
+        "tr": "2. ile 8. hafta arasında ekilen saçların çoğu dökülür. Kökler deri altında kalır ve 3. ay civarı yeniden çıkar.",
+        "de": "Zwischen Woche 2 und 8 fallen die meisten transplantierten Haare aus. Die Wurzeln bleiben unter der Haut und wachsen ab etwa dem 3. Monat nach.",
+        "es": "Entre las semanas 2 y 8 se cae la mayor parte del pelo implantado. Las raíces se quedan bajo la piel y vuelven a crecer hacia el mes 3.",
+        "fr": "Entre la 2e et la 8e semaine, la plupart des cheveux greffés tombent. Les racines restent sous la peau et repoussent vers le 3e mois.",
+        "ar": "بين الأسبوعين الثاني والثامن يتساقط معظم الشعر المزروع. تبقى الجذور تحت الجلد ويعاود الشعر النمو نحو الشهر الثالث."
       }
     },
     {
@@ -293,11 +477,19 @@
       "toDay": 120,
       "label": {
         "en": "Small pimples near the grafts",
-        "tr": "Greftlerin yanında küçük sivilceler"
+        "tr": "Greftlerin yanında küçük sivilceler",
+        "de": "Kleine Pickel in der Nähe der Grafts",
+        "es": "Granitos cerca de los injertos",
+        "fr": "Petits boutons près des greffons",
+        "ar": "بثور صغيرة قرب البصيلات"
       },
       "explanation": {
         "en": "Often appear as new hairs push through. Tell your clinic if they spread or hurt.",
-        "tr": "Yeni teller çıkarken sık görülür. Yayılır veya ağrırsa kliniğine yaz."
+        "tr": "Yeni teller çıkarken sık görülür. Yayılır veya ağrırsa kliniğine yaz.",
+        "de": "Entstehen oft, wenn neue Haare durchbrechen. Sagen Sie Ihrer Klinik Bescheid, wenn sie sich ausbreiten oder schmerzen.",
+        "es": "Suelen aparecer cuando sale el pelo nuevo. Avisa a tu clínica si se extienden o duelen.",
+        "fr": "Ils apparaissent souvent quand les nouveaux cheveux percent. Prévenez votre clinique s'ils s'étendent ou font mal.",
+        "ar": "تظهر غالبًا عندما يشقّ الشعر الجديد طريقه. أبلغ عيادتك إذا انتشرت أو آلمتك."
       }
     },
     {
@@ -307,11 +499,19 @@
       "toDay": 365,
       "label": {
         "en": "Fever above 38 °C",
-        "tr": "38 °C üstü ateş"
+        "tr": "38 °C üstü ateş",
+        "de": "Fieber über 38 °C",
+        "es": "Fiebre de más de 38 °C",
+        "fr": "Fièvre au-dessus de 38 °C",
+        "ar": "حمّى تتجاوز 38 °C"
       },
       "explanation": {
         "en": "Write to your clinic now.",
-        "tr": "Hemen kliniğine yaz."
+        "tr": "Hemen kliniğine yaz.",
+        "de": "Schreiben Sie jetzt Ihrer Klinik.",
+        "es": "Escribe ahora a tu clínica.",
+        "fr": "Écrivez dès maintenant à votre clinique.",
+        "ar": "راسل عيادتك الآن."
       }
     },
     {
@@ -321,11 +521,19 @@
       "toDay": 365,
       "label": {
         "en": "Redness or warmth that keeps spreading",
-        "tr": "Yayılan kızarıklık veya sıcaklık"
+        "tr": "Yayılan kızarıklık veya sıcaklık",
+        "de": "Rötung oder Wärme, die sich weiter ausbreitet",
+        "es": "Enrojecimiento o calor que sigue extendiéndose",
+        "fr": "Rougeur ou chaleur qui continue de s'étendre",
+        "ar": "احمرار أو سخونة تستمر في الانتشار"
       },
       "explanation": {
         "en": "Write to your clinic now.",
-        "tr": "Hemen kliniğine yaz."
+        "tr": "Hemen kliniğine yaz.",
+        "de": "Schreiben Sie jetzt Ihrer Klinik.",
+        "es": "Escribe ahora a tu clínica.",
+        "fr": "Écrivez dès maintenant à votre clinique.",
+        "ar": "راسل عيادتك الآن."
       }
     },
     {
@@ -335,11 +543,19 @@
       "toDay": 365,
       "label": {
         "en": "Yellow discharge or a bad smell",
-        "tr": "Sarı akıntı veya kötü koku"
+        "tr": "Sarı akıntı veya kötü koku",
+        "de": "Gelber Ausfluss oder unangenehmer Geruch",
+        "es": "Secreción amarilla o mal olor",
+        "fr": "Écoulement jaune ou mauvaise odeur",
+        "ar": "إفرازات صفراء أو رائحة كريهة"
       },
       "explanation": {
         "en": "Write to your clinic now.",
-        "tr": "Hemen kliniğine yaz."
+        "tr": "Hemen kliniğine yaz.",
+        "de": "Schreiben Sie jetzt Ihrer Klinik.",
+        "es": "Escribe ahora a tu clínica.",
+        "fr": "Écrivez dès maintenant à votre clinique.",
+        "ar": "راسل عيادتك الآن."
       }
     },
     {
@@ -349,11 +565,19 @@
       "toDay": 365,
       "label": {
         "en": "Severe pain painkillers don't ease",
-        "tr": "Ağrı kesiciyle geçmeyen şiddetli ağrı"
+        "tr": "Ağrı kesiciyle geçmeyen şiddetli ağrı",
+        "de": "Starke Schmerzen, die Schmerzmittel nicht lindern",
+        "es": "Dolor intenso que no se calma con analgésicos",
+        "fr": "Douleur intense que les antidouleurs ne soulagent pas",
+        "ar": "ألم شديد لا تخففه المسكّنات"
       },
       "explanation": {
         "en": "Write to your clinic now.",
-        "tr": "Hemen kliniğine yaz."
+        "tr": "Hemen kliniğine yaz.",
+        "de": "Schreiben Sie jetzt Ihrer Klinik.",
+        "es": "Escribe ahora a tu clínica.",
+        "fr": "Écrivez dès maintenant à votre clinique.",
+        "ar": "راسل عيادتك الآن."
       }
     },
     {
@@ -363,11 +587,19 @@
       "toDay": 365,
       "label": {
         "en": "Bleeding that doesn't stop with gentle pressure",
-        "tr": "Hafif baskıyla durmayan kanama"
+        "tr": "Hafif baskıyla durmayan kanama",
+        "de": "Blutung, die bei leichtem Druck nicht aufhört",
+        "es": "Sangrado que no para con una presión suave",
+        "fr": "Saignement qui ne s'arrête pas avec une légère pression",
+        "ar": "نزيف لا يتوقف بالضغط الخفيف"
       },
       "explanation": {
         "en": "Write to your clinic now.",
-        "tr": "Hemen kliniğine yaz."
+        "tr": "Hemen kliniğine yaz.",
+        "de": "Schreiben Sie jetzt Ihrer Klinik.",
+        "es": "Escribe ahora a tu clínica.",
+        "fr": "Écrivez dès maintenant à votre clinique.",
+        "ar": "راسل عيادتك الآن."
       }
     },
     {
@@ -377,11 +609,19 @@
       "toDay": 365,
       "label": {
         "en": "A painful, growing lump",
-        "tr": "Ağrılı, büyüyen şişlik"
+        "tr": "Ağrılı, büyüyen şişlik",
+        "de": "Eine schmerzhafte, wachsende Schwellung",
+        "es": "Un bulto doloroso que crece",
+        "fr": "Une bosse douloureuse qui grossit",
+        "ar": "كتلة مؤلمة تكبر"
       },
       "explanation": {
         "en": "Write to your clinic now.",
-        "tr": "Hemen kliniğine yaz."
+        "tr": "Hemen kliniğine yaz.",
+        "de": "Schreiben Sie jetzt Ihrer Klinik.",
+        "es": "Escribe ahora a tu clínica.",
+        "fr": "Écrivez dès maintenant à votre clinique.",
+        "ar": "راسل عيادتك الآن."
       }
     }
   ]

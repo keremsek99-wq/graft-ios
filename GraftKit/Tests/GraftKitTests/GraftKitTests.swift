@@ -73,7 +73,21 @@ final class JourneyTests: XCTestCase {
         let shedding = PhaseEngine(content: edited).phase(forDay: 23)
         XCTAssertEqual(shedding.cards.doThis.text("en-GB"), "Clinic wording.")
         XCTAssertEqual(edited.symptoms.first { $0.key == "fever" }?.explanation.text("tr"), "Hemen ara.")
-        XCTAssertEqual(shedding.cards.doThis.text("de"), "Clinic wording.", "missing languages fall back to English")
+        XCTAssertEqual(shedding.cards.doThis.text("de"), "Clinic wording.", "a language the clinic didn't write shows its English, not the draft")
+        XCTAssertEqual(shedding.cards.doThis.text("tr"), "Clinic wording.")
+        XCTAssertEqual(edited.symptoms.first { $0.key == "fever" }?.explanation.text("en"), "Hemen ara.", "with no English either, the clinic's other language wins over the draft")
+        XCTAssertEqual(shedding.cards.avoid.text("de"), engine.content.phases.first { $0.key == "shedding" }?.cards.avoid.text("de"), "untouched cards keep the draft")
+    }
+
+    func testBundledGuideHasEveryPatientLanguage() throws {
+        let content = try GuideContent.bundled()
+        let languages: Set<String> = ["en", "tr", "de", "es", "fr", "ar"]
+        let texts = content.phases.flatMap { [$0.name, $0.cards.doThis, $0.cards.avoid, $0.cards.normal] }
+            + content.symptoms.flatMap { [$0.label, $0.explanation] }
+        for text in texts {
+            XCTAssertEqual(Set(text.values.keys), languages)
+            XCTAssertFalse(text.values.values.contains { $0.trimmingCharacters(in: .whitespaces).isEmpty })
+        }
     }
 }
 
