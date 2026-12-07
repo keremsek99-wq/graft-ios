@@ -43,6 +43,8 @@ final class Backend {
     private(set) var procedure: ProcedureRow?
     private(set) var overrides: [ContentOverride] = []
     private(set) var sessions: [SessionRow] = []
+    /// Active (not revoked) consents, by kind.
+    private(set) var consents: [String: ConsentRow] = [:]
     /// An invite token from a link, kept until it is redeemed.
     private(set) var pendingInvite: String?
 
@@ -104,6 +106,12 @@ final class Backend {
                 .execute()
                 .value) ?? []
             overrides = rows.map { ContentOverride(contentKey: $0.contentKey, language: $0.language, body: $0.body) }
+            let consentRows: [ConsentRow] = (try? await client.from("consents")
+                .select("id, kind, version, granted_at, revoked_at")
+                .eq("patient_id", value: p.id)
+                .execute()
+                .value) ?? []
+            consents = Dictionary(consentRows.filter { $0.revokedAt == nil }.map { ($0.kind, $0) }, uniquingKeysWith: { a, _ in a })
             if let procedure {
                 sessions = (try? await client.from("photo_sessions")
                     .select("id, planned_day, due_date, taken_at")
@@ -113,6 +121,7 @@ final class Backend {
                     .value) ?? []
                 Reminders.schedule(sessions)
             }
+            await uploadPendingPhotos()
             phase = procedure == nil ? .needsSetup : .ready
         } catch {
             // Keep whatever we had; a later refresh retries. A signed-out session lands here too.
@@ -126,6 +135,70 @@ final class Backend {
         procedure = nil
         overrides = []
         sessions = []
+        consents = [:]
+    }
+
+    // MARK: - Consents (versioned, timestamped by the server, revocable)
+
+    func hasConsent(_ kind: ConsentKind) -> Bool {
+        consents[kind.rawValue] != nil
+    }
+
+    /// Records a consent with the version and a fingerprint of the exact text the patient read.
+    func grant(_ kind: ConsentKind, version: String, language: String, fingerprint: String) async throws {
+        guard let client, let patient else { throw BackendError.notConfigured }
+        try await client.from("consents")
+            .insert(NewConsent(patient_id: patient.id, kind: kind.rawValue, version: version, language: language, text_sha256: fingerprint))
+            .execute()
+        await refresh()
+    }
+
+    /// Withdraws a consent. Withdrawing (a) also deletes the photos already on the server.
+    func revoke(_ kind: ConsentKind) async throws {
+        guard let client, let row = consents[kind.rawValue] else { return }
+        let now = ISO8601DateFormatter().string(from: Date())
+        try await client.from("consents").update(RevokeUpdate(revoked_at: now)).eq("id", value: row.id).execute()
+        if kind == .a { await deleteServerPhotos() }
+        await refresh()
+    }
+
+    // MARK: - Photo uploads (only with consent a)
+
+    /// Sends photos that are on this iPhone but not yet with the clinic. Does nothing without consent (a).
+    func uploadPendingPhotos() async {
+        guard let client, let patient, hasConsent(.a) else { return }
+        let bucket = client.storage.from("patient-photos")
+        let formatter = ISO8601DateFormatter()
+        for photo in PhotoStore.shared.photos where !photo.uploaded {
+            guard let session = sessions.first(where: { $0.plannedDay == photo.day }), let data = PhotoStore.shared.data(photo) else { continue }
+            let path = "\(patient.clinicId)/\(patient.id)/\(photo.id.uuidString.lowercased()).jpg"
+            do {
+                _ = try await bucket.upload(path, data: data, options: FileOptions(contentType: "image/jpeg", upsert: false))
+                try await client.from("photos").insert(NewPhoto(
+                    patient_id: patient.id,
+                    session_id: session.id,
+                    angle: photo.angle.rawValue,
+                    storage_path: path,
+                    taken_at: formatter.string(from: photo.takenAt),
+                    aligned: photo.shift != nil
+                )).execute()
+                PhotoStore.shared.markUploaded(photo.id)
+            } catch {
+                // Try again on the next refresh; nothing is lost, the photo stays on the iPhone.
+                continue
+            }
+        }
+    }
+
+    private func deleteServerPhotos() async {
+        guard let client, let patient else { return }
+        let bucket = client.storage.from("patient-photos")
+        let folder = "\(patient.clinicId)/\(patient.id)"
+        if let files = try? await bucket.list(path: folder), !files.isEmpty {
+            _ = try? await bucket.remove(paths: files.map { "\(folder)/\($0.name)" })
+        }
+        _ = try? await client.from("photos").delete().eq("patient_id", value: patient.id).execute()
+        PhotoStore.shared.markAllNotUploaded()
     }
 
     // MARK: - Photo sessions

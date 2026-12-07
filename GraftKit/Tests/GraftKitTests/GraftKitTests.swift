@@ -176,3 +176,26 @@ final class AlignmentTests: XCTestCase {
         XCTAssertEqual(PhotoPlan.angles(zones: ["hairline", "crown"]), [.front, .crown, .donor])
     }
 }
+
+final class ConsentTests: XCTestCase {
+    func testEveryConsentHasEnglishAndTurkish() throws {
+        let catalog = try ConsentCatalog.bundled()
+        XCTAssertEqual(Set(catalog.texts.map(\.kind)), Set(ConsentKind.allCases))
+        for text in catalog.texts {
+            XCTAssertNotNil(text.body.values["en"])
+            XCTAssertNotNil(text.body.values["tr"])
+        }
+        XCTAssertNotNil(LocalDate(iso: catalog.version), "version doubles as the database's version format")
+    }
+
+    func testRenderingNamesTheClinicAndFingerprintsTheText() throws {
+        let catalog = try ConsentCatalog.bundled()
+        let shown = try XCTUnwrap(catalog.rendered(.a, language: "tr", clinic: "Demo Klinik"))
+        XCTAssertTrue(shown.title.contains("Demo Klinik"))
+        XCTAssertFalse(shown.body.contains("{clinic}"))
+        let print = ConsentCatalog.fingerprint(title: shown.title, body: shown.body)
+        XCTAssertEqual(print.count, 64)
+        XCTAssertNotEqual(print, ConsentCatalog.fingerprint(title: shown.title, body: shown.body + " "))
+        XCTAssertEqual(ConsentCatalog.sha256("abc"), "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad")
+    }
+}

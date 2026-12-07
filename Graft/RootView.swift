@@ -8,6 +8,8 @@ struct RootView: View {
     @State private var showingSample = false
     @State private var showingSignIn = false
     @State private var capturing: SessionRow?
+    /// The patient id whose consents screen has been shown once after setup.
+    @AppStorage("graft.consentsShownFor") private var consentsShownFor = ""
     private let content: GuideContent? = try? GuideContent.bundled()
 
     var body: some View {
@@ -25,6 +27,8 @@ struct RootView: View {
                     JoinClinicView()
                 case .needsSetup:
                     SetupView()
+                case .ready where backend.patient.map({ $0.id != consentsShownFor }) ?? false:
+                    ConsentsView(onboarding: true, onDone: { consentsShownFor = backend.patient?.id ?? "" })
                 case .ready:
                     if let content, let procedure = backend.procedure, let opDate = LocalDate(iso: procedure.opDate) {
                         TodayView(

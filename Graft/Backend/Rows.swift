@@ -70,6 +70,41 @@ struct SessionRow: Decodable, Hashable, Identifiable {
     }
 }
 
+struct ConsentRow: Decodable, Equatable {
+    let id: String
+    let kind: String
+    let version: String
+    let grantedAt: String
+    let revokedAt: String?
+
+    enum CodingKeys: String, CodingKey {
+        case id, kind, version
+        case grantedAt = "granted_at"
+        case revokedAt = "revoked_at"
+    }
+}
+
+struct NewConsent: Encodable {
+    let patient_id: String
+    let kind: String
+    let version: String
+    let language: String
+    let text_sha256: String
+}
+
+struct RevokeUpdate: Encodable {
+    let revoked_at: String
+}
+
+struct NewPhoto: Encodable {
+    let patient_id: String
+    let session_id: String
+    let angle: String
+    let storage_path: String
+    let taken_at: String
+    let aligned: Bool
+}
+
 struct TakenUpdate: Encodable {
     let taken_at: String
 }
