@@ -75,7 +75,7 @@ struct TodayView: View {
                             Image(systemName: "star.bubble")
                             Text("Month \(ratingMonth): how is it going?").font(.headline)
                             Spacer()
-                            Image(systemName: "chevron.right").font(.footnote)
+                            Image(systemName: "chevron.forward").font(.footnote)
                         }
                         .padding(16)
                         .frame(maxWidth: .infinity)
@@ -97,7 +97,7 @@ struct TodayView: View {
                             Image(systemName: "questionmark.circle")
                             Text("Is this normal?").font(.headline)
                             Spacer()
-                            Image(systemName: "chevron.right").font(.footnote)
+                            Image(systemName: "chevron.forward").font(.footnote)
                         }
                         .padding(16)
                         .frame(maxWidth: .infinity)
