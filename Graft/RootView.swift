@@ -9,6 +9,7 @@ struct RootView: View {
     @State private var showingSignIn = false
     @State private var capturing: SessionRow?
     @State private var showingTimelapse = false
+    @State private var showingNormalCheck = false
     /// The patient id whose consents screen has been shown once after setup.
     @AppStorage("graft.consentsShownFor") private var consentsShownFor = ""
     private let content: GuideContent? = try? GuideContent.bundled()
@@ -40,7 +41,8 @@ struct RootView: View {
                             photosDue: backend.sessionDueNow != nil,
                             nextPhotoDate: backend.nextSession.flatMap { LocalDate(iso: $0.dueDate) },
                             onTakePhotos: { capturing = backend.sessionDueNow },
-                            onTimelapse: PhotoStore.shared.photos.count >= 2 ? { showingTimelapse = true } : nil
+                            onTimelapse: PhotoStore.shared.photos.count >= 2 ? { showingTimelapse = true } : nil,
+                            onNormalCheck: { showingNormalCheck = true }
                         )
                         .toolbar {
                             NavigationLink { SettingsView() } label: { Image(systemName: "gearshape") }
@@ -64,6 +66,14 @@ struct RootView: View {
             }
             .navigationDestination(isPresented: $showingTimelapse) {
                 TimelapseView()
+            }
+            .navigationDestination(isPresented: $showingNormalCheck) {
+                if let content, let procedure = backend.procedure, let opDate = LocalDate(iso: procedure.opDate) {
+                    NormalCheckView(
+                        engine: PhaseEngine(content: content.applying(backend.overrides)),
+                        day: Journey.day(opDate: opDate, today: LocalDate.today())
+                    )
+                }
             }
             .navigationDestination(item: $capturing) { session in
                 CaptureFlowView(

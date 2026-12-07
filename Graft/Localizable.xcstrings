@@ -144,6 +144,17 @@
         }
       }
     },
+    "Day %lld · %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gün %lld · %@"
+          }
+        }
+      }
+    },
     "Delete account": {
       "extractionState": "manual",
       "localizations": {
@@ -331,6 +342,17 @@
         }
       }
     },
+    "Hello, this is %@ (GRAFT, day %lld). I have: %@.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Merhaba, ben %@ (GRAFT, %lld. gün). Şu durum var: %@."
+          }
+        }
+      }
+    },
     "Hold still": {
       "extractionState": "manual",
       "localizations": {
@@ -408,6 +430,17 @@
         }
       }
     },
+    "Is this normal?": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu normal mi?"
+          }
+        }
+      }
+    },
     "Join my clinic": {
       "extractionState": "manual",
       "localizations": {
@@ -459,6 +492,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Dil"
+          }
+        }
+      }
+    },
+    "Let %@ know": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@'e bildir"
           }
         }
       }
@@ -947,6 +991,17 @@
         }
       }
     },
+    "This list doesn't diagnose anything. If something worries you, write to your clinic. In an emergency, call your local emergency number.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu liste teşhis koymaz. Seni endişelendiren bir şey varsa kliniğine yaz. Acil durumda bulunduğun yerin acil numarasını ara."
+          }
+        }
+      }
+    },
     "This photo stays on your iPhone. It goes to your clinic only if you've agreed to that.": {
       "extractionState": "manual",
       "localizations": {
@@ -1079,6 +1134,28 @@
         }
       }
     },
+    "Write to %@ on WhatsApp": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@'e WhatsApp'tan yaz"
+          }
+        }
+      }
+    },
+    "Write to your clinic": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kliniğine yaz"
+          }
+        }
+      }
+    },
     "You need at least two photos of this view.": {
       "extractionState": "manual",
       "localizations": {
@@ -1130,6 +1207,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "GRAFT'ı sana kliniğin veriyor: gün gün bir rehber ve her seferinde aynı açıdan çekilen bir fotoğraf günlüğü."
+          }
+        }
+      }
+    },
+    "Your clinic will see this in its list. If it's urgent, also call them.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kliniğin bunu listesinde görür. Acilse ayrıca ara."
           }
         }
       }

@@ -13,6 +13,7 @@ struct TodayView: View {
     var nextPhotoDate: LocalDate? = nil
     var onTakePhotos: (() -> Void)? = nil
     var onTimelapse: (() -> Void)? = nil
+    var onNormalCheck: (() -> Void)? = nil
 
     @Environment(\.locale) private var locale
 
@@ -66,6 +67,22 @@ struct TodayView: View {
                 JourneyStrip(day: day)
                     .frame(height: 72)
                     .accessibilityLabel(Text("Week \(min(52, day / 7 + 1)) of 52"))
+                if let onNormalCheck {
+                    Button(action: onNormalCheck) {
+                        HStack {
+                            Image(systemName: "questionmark.circle")
+                            Text("Is this normal?").font(.headline)
+                            Spacer()
+                            Image(systemName: "chevron.right").font(.footnote)
+                        }
+                        .padding(16)
+                        .frame(maxWidth: .infinity)
+                        .foregroundStyle(Theme.ink)
+                        .background(Theme.surface, in: RoundedRectangle(cornerRadius: 18))
+                        .overlay(RoundedRectangle(cornerRadius: 18).stroke(Theme.line))
+                    }
+                    .buttonStyle(.plain)
+                }
                 CardView(title: "Do", text: phase.cards.doThis.text(language), tone: Theme.accent)
                 CardView(title: "Don't", text: phase.cards.avoid.text(language), tone: Theme.ink)
                 CardView(title: "Normal right now", text: phase.cards.normal.text(language), tone: Theme.normal)
