@@ -1,6 +1,6 @@
 import Foundation
 
-/// A text in several languages. Missing languages fall back to English.
+/// A text in several languages. Missing languages fall back to English, then to the first language in alphabetical order.
 public struct Localized: Hashable, Sendable, Codable {
     public private(set) var values: [String: String]
 
@@ -20,7 +20,7 @@ public struct Localized: Hashable, Sendable, Codable {
     /// `language` may be a full identifier such as "de-AT"; only its language code is used.
     public func text(_ language: String) -> String {
         let code = String(language.prefix(while: { $0 != "-" && $0 != "_" })).lowercased()
-        return values[code] ?? values["en"] ?? values.values.first ?? ""
+        return values[code] ?? values["en"] ?? values.keys.sorted().first.flatMap { values[$0] } ?? ""
     }
 
     public func replacing(_ language: String, with text: String) -> Localized {
@@ -104,26 +104,33 @@ public struct GuideContent: Sendable, Codable {
     }
 
     /// Applies the clinic's edits. Unknown keys are ignored, so an old app never breaks on new content.
+    ///
+    /// A clinic's wording replaces the draft in every language, not only in the languages it wrote:
+    /// a patient whose language the clinic left out sees the clinic's English (or another language it
+    /// wrote), never the GRAFT draft, so a draft can't contradict the clinic's own instructions.
     public func applying(_ overrides: [ContentOverride]) -> GuideContent {
         var copy = self
-        for o in overrides {
-            let parts = o.contentKey.split(separator: ".").map(String.init)
+        let byKey = Dictionary(grouping: overrides, by: \.contentKey)
+        for key in byKey.keys.sorted() {
+            let rows = byKey[key] ?? []
+            let clinic = Localized(Dictionary(rows.map { ($0.language, $0.body) }, uniquingKeysWith: { _, last in last }))
+            let parts = key.split(separator: ".").map(String.init)
             guard parts.count == 3 else { continue }
             switch parts[0] {
             case "phase":
                 guard let i = copy.phases.firstIndex(where: { $0.key == parts[1] }) else { continue }
                 switch parts[2] {
-                case "name": copy.phases[i].name = copy.phases[i].name.replacing(o.language, with: o.body)
-                case "do": copy.phases[i].cards.doThis = copy.phases[i].cards.doThis.replacing(o.language, with: o.body)
-                case "dont": copy.phases[i].cards.avoid = copy.phases[i].cards.avoid.replacing(o.language, with: o.body)
-                case "normal": copy.phases[i].cards.normal = copy.phases[i].cards.normal.replacing(o.language, with: o.body)
+                case "name": copy.phases[i].name = clinic
+                case "do": copy.phases[i].cards.doThis = clinic
+                case "dont": copy.phases[i].cards.avoid = clinic
+                case "normal": copy.phases[i].cards.normal = clinic
                 default: continue
                 }
             case "symptom":
                 guard let i = copy.symptoms.firstIndex(where: { $0.key == parts[1] }) else { continue }
                 switch parts[2] {
-                case "label": copy.symptoms[i].label = copy.symptoms[i].label.replacing(o.language, with: o.body)
-                case "text": copy.symptoms[i].explanation = copy.symptoms[i].explanation.replacing(o.language, with: o.body)
+                case "label": copy.symptoms[i].label = clinic
+                case "text": copy.symptoms[i].explanation = clinic
                 default: continue
                 }
             default:
