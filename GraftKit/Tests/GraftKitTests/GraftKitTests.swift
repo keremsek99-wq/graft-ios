@@ -178,12 +178,18 @@ final class AlignmentTests: XCTestCase {
 }
 
 final class ConsentTests: XCTestCase {
-    func testEveryConsentHasEnglishAndTurkish() throws {
+    func testEveryConsentHasEveryPatientLanguage() throws {
         let catalog = try ConsentCatalog.bundled()
         XCTAssertEqual(Set(catalog.texts.map(\.kind)), Set(ConsentKind.allCases))
+        let languages: Set<String> = ["en", "tr", "de", "es", "fr", "ar"]
         for text in catalog.texts {
-            XCTAssertNotNil(text.body.values["en"])
-            XCTAssertNotNil(text.body.values["tr"])
+            XCTAssertEqual(Set(text.title.values.keys), languages)
+            XCTAssertEqual(Set(text.body.values.keys), languages)
+            for language in languages {
+                let shown = try XCTUnwrap(catalog.rendered(text.kind, language: language, clinic: "Demo Klinik"))
+                XCTAssertTrue(shown.title.contains("Demo Klinik") || shown.body.contains("Demo Klinik"), "\(text.kind) [\(language)] names the clinic")
+                XCTAssertFalse((shown.title + shown.body).contains("{clinic}"))
+            }
         }
         XCTAssertNotNil(LocalDate(iso: catalog.version), "version doubles as the database's version format")
     }
