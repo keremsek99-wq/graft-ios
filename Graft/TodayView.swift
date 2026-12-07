@@ -12,6 +12,7 @@ struct TodayView: View {
     var photosDue: Bool = false
     var nextPhotoDate: LocalDate? = nil
     var onTakePhotos: (() -> Void)? = nil
+    var onTimelapse: (() -> Void)? = nil
 
     @Environment(\.locale) private var locale
 
@@ -55,6 +56,12 @@ struct TodayView: View {
                     Text("Next photos: \(nextPhotoDate.dotted)")
                         .font(.footnote)
                         .foregroundStyle(Theme.ink2)
+                }
+                if let onTimelapse {
+                    Button(action: onTimelapse) {
+                        Label("My timelapse", systemImage: "play.rectangle")
+                            .font(.subheadline.weight(.semibold))
+                    }
                 }
                 JourneyStrip(day: day)
                     .frame(height: 72)

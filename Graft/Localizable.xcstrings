@@ -34,6 +34,17 @@
         }
       }
     },
+    "Back": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ense"
+          }
+        }
+      }
+    },
     "Back of the head": {
       "extractionState": "manual",
       "localizations": {
@@ -107,6 +118,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tepe"
+          }
+        }
+      }
+    },
+    "Day %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gün %lld"
           }
         }
       }
@@ -228,6 +250,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Adın"
+          }
+        }
+      }
+    },
+    "Format": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Format"
           }
         }
       }
@@ -441,6 +474,28 @@
         }
       }
     },
+    "Made on your iPhone from your own photos. Every frame shows its date; nothing is retouched.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone'unda, kendi fotoğraflarından yapılır. Her karede tarih vardır; hiçbir şey rötuşlanmaz."
+          }
+        }
+      }
+    },
+    "Make my video": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Videomu oluştur"
+          }
+        }
+      }
+    },
     "Mid-scalp": {
       "extractionState": "manual",
       "localizations": {
@@ -448,6 +503,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Orta bölge"
+          }
+        }
+      }
+    },
+    "Month %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ay %lld"
           }
         }
       }
@@ -481,6 +547,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Biraz uzaklaş"
+          }
+        }
+      }
+    },
+    "My timelapse": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zaman atlamalı videom"
           }
         }
       }
@@ -613,6 +690,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Mümkünse geçen seferki yer ve ışık. Her şey hizalanınca fotoğraf kendiliğinden çekilir."
+          }
+        }
+      }
+    },
+    "Save or share": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kaydet veya paylaş"
           }
         }
       }
@@ -815,6 +903,17 @@
         }
       }
     },
+    "The video couldn't be made. Try again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video oluşturulamadı. Tekrar dene."
+          }
+        }
+      }
+    },
     "This build can't connect yet.": {
       "extractionState": "manual",
       "localizations": {
@@ -892,6 +991,17 @@
         }
       }
     },
+    "View": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Açı"
+          }
+        }
+      }
+    },
     "We can't see your face yet": {
       "extractionState": "manual",
       "localizations": {
@@ -965,6 +1075,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ ile"
+          }
+        }
+      }
+    },
+    "You need at least two photos of this view.": {
+      "extractionState": "manual",
+      "localizations": {
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu açıdan en az iki fotoğrafın olmalı."
           }
         }
       }

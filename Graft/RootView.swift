@@ -8,6 +8,7 @@ struct RootView: View {
     @State private var showingSample = false
     @State private var showingSignIn = false
     @State private var capturing: SessionRow?
+    @State private var showingTimelapse = false
     /// The patient id whose consents screen has been shown once after setup.
     @AppStorage("graft.consentsShownFor") private var consentsShownFor = ""
     private let content: GuideContent? = try? GuideContent.bundled()
@@ -38,7 +39,8 @@ struct RootView: View {
                             clinicName: backend.clinic?.name,
                             photosDue: backend.sessionDueNow != nil,
                             nextPhotoDate: backend.nextSession.flatMap { LocalDate(iso: $0.dueDate) },
-                            onTakePhotos: { capturing = backend.sessionDueNow }
+                            onTakePhotos: { capturing = backend.sessionDueNow },
+                            onTimelapse: PhotoStore.shared.photos.count >= 2 ? { showingTimelapse = true } : nil
                         )
                         .toolbar {
                             NavigationLink { SettingsView() } label: { Image(systemName: "gearshape") }
@@ -59,6 +61,9 @@ struct RootView: View {
             }
             .navigationDestination(isPresented: $showingSignIn) {
                 SignInView()
+            }
+            .navigationDestination(isPresented: $showingTimelapse) {
+                TimelapseView()
             }
             .navigationDestination(item: $capturing) { session in
                 CaptureFlowView(
