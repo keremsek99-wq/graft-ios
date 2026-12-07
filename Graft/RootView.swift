@@ -10,6 +10,8 @@ struct RootView: View {
     @State private var capturing: SessionRow?
     @State private var showingTimelapse = false
     @State private var showingNormalCheck = false
+    @State private var ratingMonth: Int?
+    @AppStorage("graft.reviewLinksDismissed") private var reviewLinksDismissed = false
     /// The patient id whose consents screen has been shown once after setup.
     @AppStorage("graft.consentsShownFor") private var consentsShownFor = ""
     private let content: GuideContent? = try? GuideContent.bundled()
@@ -42,7 +44,13 @@ struct RootView: View {
                             nextPhotoDate: backend.nextSession.flatMap { LocalDate(iso: $0.dueDate) },
                             onTakePhotos: { capturing = backend.sessionDueNow },
                             onTimelapse: PhotoStore.shared.photos.count >= 2 ? { showingTimelapse = true } : nil,
-                            onNormalCheck: { showingNormalCheck = true }
+                            onNormalCheck: { showingNormalCheck = true },
+                            ratingMonth: Milestones.ratingDue(day: Journey.day(opDate: opDate, today: LocalDate.today()), answered: backend.ratedMonths),
+                            onRate: { ratingMonth = Milestones.ratingDue(day: Journey.day(opDate: opDate, today: LocalDate.today()), answered: backend.ratedMonths) },
+                            showReviewLinks: !reviewLinksDismissed
+                                && Milestones.showsReviewLinks(day: Journey.day(opDate: opDate, today: LocalDate.today()))
+                                && (backend.clinic?.reviewGoogleUrl != nil || backend.clinic?.reviewTrustpilotUrl != nil),
+                            onDismissReviewLinks: { reviewLinksDismissed = true }
                         )
                         .toolbar {
                             NavigationLink { SettingsView() } label: { Image(systemName: "gearshape") }
@@ -66,6 +74,9 @@ struct RootView: View {
             }
             .navigationDestination(isPresented: $showingTimelapse) {
                 TimelapseView()
+            }
+            .navigationDestination(item: $ratingMonth) { month in
+                RatingView(month: month, onDone: { ratingMonth = nil })
             }
             .navigationDestination(isPresented: $showingNormalCheck) {
                 if let content, let procedure = backend.procedure, let opDate = LocalDate(iso: procedure.opDate) {

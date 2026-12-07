@@ -123,6 +123,17 @@ struct NewAlert: Encodable {
     let symptom: String
 }
 
+struct RatingRow: Decodable {
+    let month: Int
+}
+
+struct NewRating: Encodable {
+    let patient_id: String
+    let month: Int
+    let score: Int
+    let note: String?
+}
+
 struct TakenUpdate: Encodable {
     let taken_at: String
 }

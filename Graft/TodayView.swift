@@ -14,6 +14,11 @@ struct TodayView: View {
     var onTakePhotos: (() -> Void)? = nil
     var onTimelapse: (() -> Void)? = nil
     var onNormalCheck: (() -> Void)? = nil
+    /// Milestone month whose satisfaction question is open, if any.
+    var ratingMonth: Int? = nil
+    var onRate: (() -> Void)? = nil
+    var showReviewLinks = false
+    var onDismissReviewLinks: (() -> Void)? = nil
 
     @Environment(\.locale) private var locale
 
@@ -63,6 +68,25 @@ struct TodayView: View {
                         Label("My timelapse", systemImage: "play.rectangle")
                             .font(.subheadline.weight(.semibold))
                     }
+                }
+                if let ratingMonth, let onRate {
+                    Button(action: onRate) {
+                        HStack {
+                            Image(systemName: "star.bubble")
+                            Text("Month \(ratingMonth): how is it going?").font(.headline)
+                            Spacer()
+                            Image(systemName: "chevron.right").font(.footnote)
+                        }
+                        .padding(16)
+                        .frame(maxWidth: .infinity)
+                        .foregroundStyle(Theme.ink)
+                        .background(Theme.surface, in: RoundedRectangle(cornerRadius: 18))
+                        .overlay(RoundedRectangle(cornerRadius: 18).stroke(Theme.line))
+                    }
+                    .buttonStyle(.plain)
+                }
+                if showReviewLinks {
+                    ReviewLinksCard(onDismiss: { onDismissReviewLinks?() })
                 }
                 JourneyStrip(day: day)
                     .frame(height: 72)
