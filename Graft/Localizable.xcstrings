@@ -4,6 +4,30 @@
     "%lld of 5": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld من 5"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld von 5"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld de 5"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld sur 5"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -15,6 +39,30 @@
     "6-digit code": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رمز من 6 أرقام"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "6-stelliger Code"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Código de 6 dígitos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Code à 6 chiffres"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -26,6 +74,30 @@
     "A few words help other people choosing a clinic. Write whatever you think, good or bad.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بضع كلمات تساعد الآخرين على اختيار عيادة. اكتب رأيك، جيدًا كان أم سيئًا."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein paar Worte helfen anderen bei der Wahl einer Klinik. Schreiben Sie, was Sie denken – ob gut oder schlecht."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unas palabras ayudan a otras personas a elegir clínica. Escribe lo que pienses, bueno o malo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quelques mots aident d'autres personnes à choisir une clinique. Écrivez ce que vous pensez, en bien ou en mal."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -37,6 +109,30 @@
     "A minute, same place and light as last time.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دقيقة واحدة، في المكان والإضاءة نفسيهما كالمرة السابقة."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eine Minute, gleicher Ort und gleiches Licht wie beim letzten Mal."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un minuto, mismo lugar y misma luz que la última vez."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une minute, même endroit et même lumière que la dernière fois."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -48,6 +144,30 @@
     "A personal link to your clinic's page. It counts how many people visit; nobody gets a reward or payment.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رابط شخصي لصفحة عيادتك. يحسب عدد الزوار، ولا يحصل أحد على مكافأة أو مقابل مالي."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein persönlicher Link zur Seite Ihrer Klinik. Er zählt, wie viele Menschen sie besuchen; niemand erhält eine Prämie oder Zahlung."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un enlace personal a la página de tu clínica. Cuenta cuántas personas la visitan; nadie recibe recompensas ni pagos."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un lien personnel vers la page de votre clinique. Il compte le nombre de visites ; personne ne reçoit de récompense ni de paiement."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -59,6 +179,30 @@
     "Anything you'd like your clinic to know? (optional)": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هل تودّ إخبار عيادتك بشيء؟ (اختياري)"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Möchten Sie Ihrer Klinik etwas mitteilen? (optional)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Algo que quieras contarle a tu clínica? (opcional)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quelque chose à dire à votre clinique ? (facultatif)"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -70,6 +214,30 @@
     "Areas": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المناطق"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bereiche"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zonas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zones"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -81,6 +249,30 @@
     "Back": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مؤخرة الرأس"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hinterkopf"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuca"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuque"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -92,6 +284,30 @@
     "Back of the head": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مؤخرة الرأس"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hinterkopf"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parte posterior de la cabeza"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arrière de la tête"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -103,6 +319,30 @@
     "Centre your face like last time": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ضع وجهك في المنتصف كالمرة السابقة"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gesicht wie beim letzten Mal mittig ausrichten"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Centra tu cara como la última vez"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Centrez votre visage comme la dernière fois"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -114,6 +354,30 @@
     "Check your email": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تحقّق من بريدك الإلكتروني"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prüfen Sie Ihre E-Mails"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revisa tu correo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consultez vos e-mails"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -125,6 +389,30 @@
     "Clinic code": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رمز العيادة"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klinikcode"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Código de la clínica"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Code de la clinique"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -136,6 +424,30 @@
     "Consents": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الموافقات"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einwilligungen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consentimientos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consentements"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -147,6 +459,30 @@
     "Continue": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "متابعة"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Weiter"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuer"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -158,6 +494,30 @@
     "Crown": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قمة الرأس"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oberkopf"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coronilla"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vertex"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -169,6 +529,30 @@
     "Day %lld": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اليوم %lld"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tag %lld"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Día %lld"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jour %lld"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -180,6 +564,30 @@
     "Day %lld / 365": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اليوم %lld من 365"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tag %lld / 365"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Día %lld / 365"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jour %lld / 365"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -191,6 +599,30 @@
     "Day %lld · %@": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اليوم %lld · %@"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tag %lld · %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Día %lld · %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jour %lld · %@"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -202,6 +634,30 @@
     "Delete account": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حذف الحساب"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konto löschen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar cuenta"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer le compte"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -213,6 +669,30 @@
     "Delete my account": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حذف حسابي"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mein Konto löschen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar mi cuenta"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer mon compte"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -224,6 +704,30 @@
     "Delete your account?": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هل تريد حذف حسابك؟"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konto löschen?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Eliminar tu cuenta?"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer votre compte ?"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -235,6 +739,30 @@
     "Deletes your photos, your answers and your account from GRAFT's servers. Photos and videos you saved to your own phone stay with you.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يحذف صورك وإجاباتك وحسابك من خوادم GRAFT. تبقى الصور ومقاطع الفيديو التي حفظتها على هاتفك لديك."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Löscht Ihre Fotos, Ihre Antworten und Ihr Konto von den GRAFT-Servern. Fotos und Videos, die Sie auf Ihrem eigenen Telefon gespeichert haben, bleiben bei Ihnen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elimina tus fotos, tus respuestas y tu cuenta de los servidores de GRAFT. Las fotos y vídeos que guardaste en tu teléfono se quedan contigo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprime vos photos, vos réponses et votre compte des serveurs de GRAFT. Les photos et vidéos enregistrées sur votre téléphone restent chez vous."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -246,6 +774,30 @@
     "Do": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "افعل"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Empfohlen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Qué hacer"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "À faire"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -257,6 +809,30 @@
     "Don't": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تجنّب"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vermeiden"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Qué evitar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "À éviter"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -268,6 +844,30 @@
     "Draft wording · %@": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "صياغة مبدئية · %@"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entwurfstext · %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Texto en borrador · %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Texte provisoire · %@"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -279,6 +879,30 @@
     "Each choice is separate and optional. Saying no changes nothing in your treatment, and you can change your mind here at any time.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "كل خيار مستقل واختياري. الرفض لا يغيّر شيئًا في علاجك، ويمكنك تغيير رأيك هنا في أي وقت."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jede Auswahl ist eigenständig und freiwillig. Ein Nein ändert nichts an Ihrer Behandlung, und Sie können Ihre Entscheidung hier jederzeit ändern."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada opción es independiente y voluntaria. Decir que no no cambia nada en tu tratamiento, y puedes cambiar de opinión aquí en cualquier momento."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chaque choix est distinct et facultatif. Refuser ne change rien à votre traitement, et vous pouvez changer d'avis ici à tout moment."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -290,6 +914,30 @@
     "Email": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "البريد الإلكتروني"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E-Mail"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Correo electrónico"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E-mail"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -301,6 +949,30 @@
     "First name": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الاسم الأول"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vorname"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nombre"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prénom"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -312,6 +984,30 @@
     "Format": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التنسيق"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Format"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Formato"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Format"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -323,6 +1019,30 @@
     "Front": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الأمام"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vorne"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frente"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Face"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -334,6 +1054,30 @@
     "GRAFT needs the camera for your progress photos. You can allow it in Settings.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يحتاج GRAFT إلى الكاميرا لالتقاط صور تقدّمك. يمكنك السماح بذلك من الإعدادات."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GRAFT benötigt die Kamera für Ihre Fortschrittsfotos. Sie können den Zugriff in den Einstellungen erlauben."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GRAFT necesita la cámara para tus fotos de progreso. Puedes permitirlo en Ajustes."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GRAFT a besoin de l'appareil photo pour vos photos de suivi. Vous pouvez l'autoriser dans Réglages."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -345,6 +1089,30 @@
     "Get started": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ابدأ"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los geht's"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Empezar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Commencer"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -356,6 +1124,30 @@
     "Given on %@ · version %@": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مُنحت في %@ · الإصدار %@"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erteilt am %@ · Version %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otorgado el %@ · versión %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Donné le %@ · version %@"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -367,6 +1159,30 @@
     "Grafts (optional)": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عدد البصيلات (اختياري)"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grafts (optional)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Injertos (opcional)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Greffons (facultatif)"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -378,6 +1194,30 @@
     "Hairline": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خط الشعر الأمامي"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haarlinie"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Línea frontal"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ligne frontale"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -389,6 +1229,30 @@
     "Hello, this is %@ (GRAFT, day %lld). I have: %@.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مرحبًا، أنا %@ (GRAFT، اليوم %lld). لديّ: %@."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hallo, hier ist %@ (GRAFT, Tag %lld). Ich habe: %@."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hola, soy %@ (GRAFT, día %lld). Tengo: %@."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bonjour, c'est %@ (GRAFT, jour %lld). J'ai : %@."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -400,6 +1264,30 @@
     "Hold still": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اثبت مكانك"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stillhalten"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No te muevas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ne bougez plus"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -411,6 +1299,30 @@
     "Hold the phone at eye level, push your hair back and look straight ahead. Line your face up with last time's photo.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أمسك الهاتف بمستوى عينيك، وأرجع شعرك إلى الخلف، وانظر إلى الأمام مباشرة. طابق وجهك مع صورة المرة السابقة."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Halten Sie das Telefon auf Augenhöhe, streichen Sie die Haare zurück und schauen Sie geradeaus. Richten Sie Ihr Gesicht am Foto vom letzten Mal aus."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sujeta el teléfono a la altura de los ojos, echa el pelo hacia atrás y mira al frente. Alinea tu cara con la foto de la última vez."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tenez le téléphone à hauteur des yeux, ramenez vos cheveux en arrière et regardez droit devant. Alignez votre visage sur la photo précédente."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -422,6 +1334,30 @@
     "Hold the phone flat above your head, screen facing up. You won't see the screen: it clicks when it's level and takes the photo itself.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أمسك الهاتف أفقيًا فوق رأسك والشاشة إلى الأعلى. لن ترى الشاشة: ستسمع نقرة عندما يستوي، ثم يلتقط الصورة بنفسه."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Halten Sie das Telefon flach über Ihren Kopf, Bildschirm nach oben. Sie sehen den Bildschirm nicht: Es klickt, sobald es gerade ist, und macht das Foto selbst."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sujeta el teléfono en horizontal sobre tu cabeza, con la pantalla hacia arriba. No verás la pantalla: suena un clic cuando está nivelado y hace la foto solo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tenez le téléphone à plat au-dessus de votre tête, écran vers le haut. Vous ne verrez pas l'écran : un clic retentit quand il est à niveau et la photo se prend toute seule."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -433,6 +1369,30 @@
     "Hold the phone like last time": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أمسك الهاتف كالمرة السابقة"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Halten Sie das Telefon wie beim letzten Mal"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sujeta el teléfono como la última vez"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tenez le téléphone comme la dernière fois"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -444,6 +1404,30 @@
     "Hold the phone upright behind your head, screen facing away from you. It takes the photo itself when it's straight.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أمسك الهاتف عموديًا خلف رأسك والشاشة بعيدة عنك. يلتقط الصورة بنفسه عندما يستقيم."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Halten Sie das Telefon aufrecht hinter Ihren Kopf, Bildschirm von Ihnen weg. Es macht das Foto selbst, sobald es gerade ist."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sujeta el teléfono en vertical detrás de tu cabeza, con la pantalla hacia fuera. Hace la foto solo cuando está recto."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tenez le téléphone à la verticale derrière votre tête, écran tourné vers l'extérieur. La photo se prend toute seule quand il est droit."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -455,6 +1439,30 @@
     "How happy are you with your recovery so far?": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ما مدى رضاك عن تعافيك حتى الآن؟"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wie zufrieden sind Sie bisher mit Ihrer Genesung?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Cómo valoras tu recuperación hasta ahora?"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comment jugez-vous votre récupération jusqu'ici ?"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -466,6 +1474,30 @@
     "I don't have an invite, use a code": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ليست لديّ دعوة، استخدام رمز"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ich habe keine Einladung – Code verwenden"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No tengo invitación, usar un código"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je n'ai pas d'invitation, utiliser un code"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -477,6 +1509,30 @@
     "In 12 months, you'll have a video of your own change.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بعد 12 شهرًا سيكون لديك فيديو لتغيّرك أنت."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In 12 Monaten haben Sie ein Video Ihrer eigenen Veränderung."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En 12 meses tendrás un vídeo de tu propio cambio."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dans 12 mois, vous aurez une vidéo de votre propre évolution."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -488,6 +1544,30 @@
     "Is this normal?": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هل هذا طبيعي؟"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ist das normal?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Es normal?"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Est-ce normal ?"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -499,6 +1579,30 @@
     "Join my clinic": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الانضمام إلى عيادتي"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meiner Klinik beitreten"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unirme a mi clínica"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rejoindre ma clinique"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -510,6 +1614,30 @@
     "Keep and finish": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "احتفظ وأنهِ"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Behalten und fertig"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardar y terminar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Garder et terminer"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -521,6 +1649,30 @@
     "Keep your head level": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أبقِ رأسك مستقيمًا"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopf gerade halten"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mantén la cabeza recta"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gardez la tête droite"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -532,6 +1684,30 @@
     "Keep, next view": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "احتفظ، الزاوية التالية"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Behalten, nächste Ansicht"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardar, siguiente vista"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Garder, vue suivante"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -543,6 +1719,30 @@
     "Language": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اللغة"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprache"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Idioma"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Langue"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -554,6 +1754,30 @@
     "Let %@ know": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أبلغ %@"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ informieren"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avisar a %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prévenir %@"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -565,6 +1789,30 @@
     "Look straight at the camera": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "انظر إلى الكاميرا مباشرة"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schauen Sie gerade in die Kamera"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mira directamente a la cámara"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Regardez droit vers l'objectif"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -576,6 +1824,30 @@
     "Made on your iPhone from your own photos. Every frame shows its date; nothing is retouched.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يُصنع على iPhone من صورك أنت. كل لقطة تُظهر تاريخها، ولا يُعدَّل شيء."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auf Ihrem iPhone aus Ihren eigenen Fotos erstellt. Jedes Bild zeigt sein Datum; nichts wird retuschiert."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hecho en tu iPhone con tus propias fotos. Cada fotograma muestra su fecha; no se retoca nada."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Créée sur votre iPhone à partir de vos propres photos. Chaque image affiche sa date ; rien n'est retouché."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -587,6 +1859,30 @@
     "Make my video": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أنشئ الفيديو الخاص بي"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mein Video erstellen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crear mi vídeo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Créer ma vidéo"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -598,6 +1894,30 @@
     "Mid-scalp": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "منتصف الرأس"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mittelkopf"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zona media"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zone médiane"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -609,6 +1929,30 @@
     "Month %lld": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الشهر %lld"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Monat %lld"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mes %lld"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mois %lld"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -620,6 +1964,30 @@
     "Month %lld: how is it going?": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الشهر %lld: كيف تسير الأمور؟"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Monat %lld: Wie läuft es?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mes %lld: ¿cómo va todo?"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mois %lld : comment ça se passe ?"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -631,6 +1999,30 @@
     "More light, please": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المزيد من الإضاءة من فضلك"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bitte mehr Licht"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Más luz, por favor"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plus de lumière, s'il vous plaît"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -642,6 +2034,30 @@
     "Move a little closer": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اقترب قليلًا"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Etwas näher kommen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acércate un poco"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rapprochez-vous un peu"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -653,6 +2069,30 @@
     "Move a little further away": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ابتعد قليلًا"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Etwas weiter weg"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aléjate un poco"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Éloignez-vous un peu"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -664,6 +2104,30 @@
     "My timelapse": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الفيديو المتسارع الخاص بي"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mein Zeitraffer"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mi timelapse"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mon timelapse"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -675,6 +2139,30 @@
     "Next photos: %@": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الصور التالية: %@"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nächste Fotos: %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Próximas fotos: %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prochaines photos : %@"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -686,6 +2174,30 @@
     "No password. We email you a sign-in link.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بلا كلمة مرور. نرسل إليك رابط تسجيل الدخول بالبريد الإلكتروني."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kein Passwort. Wir senden Ihnen einen Anmeldelink per E-Mail."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin contraseña. Te enviamos un enlace de acceso por correo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas de mot de passe. Nous vous envoyons un lien de connexion par e-mail."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -697,6 +2209,30 @@
     "Normal right now": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "طبيعي الآن"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gerade normal"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Normal ahora"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Normal en ce moment"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -708,6 +2244,30 @@
     "Not lining up? Take it yourself.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يتطابق؟ التقطها بنفسك."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passt es nicht? Selbst auslösen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿No se alinea? Hazla tú."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ça ne s'aligne pas ? Prenez-la vous-même."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -719,6 +2279,30 @@
     "Not now": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ليس الآن"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht jetzt"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahora no"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas maintenant"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -730,6 +2314,30 @@
     "Open the camera": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "افتح الكاميرا"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kamera öffnen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir la cámara"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir l'appareil photo"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -741,6 +2349,30 @@
     "Open the link in the email on this iPhone. If the email shows a 6-digit code, you can type it here instead.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "افتح الرابط الموجود في البريد على هذا الـ iPhone. إذا ظهر في البريد رمز من 6 أرقام، يمكنك كتابته هنا بدلًا من ذلك."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffnen Sie den Link in der E-Mail auf diesem iPhone. Wenn die E-Mail einen 6-stelligen Code enthält, können Sie ihn stattdessen hier eingeben."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre el enlace del correo en este iPhone. Si el correo muestra un código de 6 dígitos, también puedes escribirlo aquí."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrez le lien de l'e-mail sur cet iPhone. Si l'e-mail affiche un code à 6 chiffres, vous pouvez aussi le saisir ici."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -752,6 +2384,30 @@
     "Photo %lld of %lld": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الصورة %lld من %lld"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foto %lld von %lld"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foto %lld de %lld"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photo %lld sur %lld"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -763,6 +2419,30 @@
     "Photo day": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يوم التصوير"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fototag"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Día de fotos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jour de photos"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -774,6 +2454,30 @@
     "Procedure date": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تاريخ العملية"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datum des Eingriffs"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fecha de la intervención"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Date de l'intervention"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -785,6 +2489,30 @@
     "Read the full text": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اقرأ النص الكامل"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vollständigen Text lesen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leer el texto completo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lire le texte complet"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -796,6 +2524,30 @@
     "Recommend my clinic": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أوصِ بعيادتي"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meine Klinik empfehlen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recomendar mi clínica"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recommander ma clinique"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -807,6 +2559,30 @@
     "Retake": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إعادة الالتقاط"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neu aufnehmen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repetir"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reprendre"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -818,6 +2594,30 @@
     "Same place, same light as last time if you can. The photo takes itself when everything lines up.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إن أمكن، المكان والإضاءة نفسهما كالمرة السابقة. تُلتقط الصورة تلقائيًا عندما يتطابق كل شيء."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wenn möglich gleicher Ort und gleiches Licht wie beim letzten Mal. Das Foto wird automatisch aufgenommen, sobald alles passt."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si puedes, mismo lugar y misma luz que la última vez. La foto se hace sola cuando todo está alineado."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si possible, même endroit et même lumière que la dernière fois. La photo se prend toute seule quand tout est aligné."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -829,6 +2629,30 @@
     "Save or share": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "احفظ أو شارك"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sichern oder teilen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardar o compartir"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enregistrer ou partager"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -840,6 +2664,30 @@
     "See a sample day": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شاهد يومًا نموذجيًا"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beispieltag ansehen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ver un día de ejemplo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voir une journée type"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -851,6 +2699,30 @@
     "Send": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إرسال"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Senden"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enviar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envoyer"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -862,6 +2734,30 @@
     "Send sign-in email": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أرسل بريد تسجيل الدخول"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anmelde-E-Mail senden"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enviar correo de acceso"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envoyer l'e-mail de connexion"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -873,6 +2769,30 @@
     "Settings": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الإعدادات"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einstellungen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réglages"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -884,6 +2804,30 @@
     "Sign in": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تسجيل الدخول"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anmelden"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Iniciar sesión"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se connecter"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -895,6 +2839,30 @@
     "Sign in with code": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تسجيل الدخول بالرمز"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mit Code anmelden"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Iniciar sesión con código"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se connecter avec un code"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -906,6 +2874,30 @@
     "Sign out": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تسجيل الخروج"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abmelden"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerrar sesión"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se déconnecter"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -917,6 +2909,30 @@
     "Six letters and numbers. Your clinic gives you this code.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ستة أحرف وأرقام. تعطيك عيادتك هذا الرمز."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sechs Buchstaben und Ziffern. Diesen Code erhalten Sie von Ihrer Klinik."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seis letras y números. Tu clínica te da este código."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Six lettres et chiffres. Votre clinique vous donne ce code."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -928,6 +2944,30 @@
     "Something went wrong. Try again.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حدث خطأ ما. حاول مرة أخرى."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Etwas ist schiefgelaufen. Bitte erneut versuchen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Algo salió mal. Inténtalo de nuevo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une erreur s'est produite. Réessayez."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -939,6 +2979,30 @@
     "Start my 12 months": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ابدأ أشهري الـ 12"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meine 12 Monate starten"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Empezar mis 12 meses"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Commencer mes 12 mois"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -950,6 +3014,30 @@
     "Stop sharing and delete": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أوقف المشاركة واحذف"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teilen beenden und löschen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dejar de compartir y eliminar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arrêter le partage et supprimer"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -961,6 +3049,30 @@
     "Stop sharing photos with your clinic?": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هل تريد إيقاف مشاركة الصور مع عيادتك؟"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotos nicht mehr mit Ihrer Klinik teilen?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Dejar de compartir fotos con tu clínica?"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arrêter de partager vos photos avec votre clinique ?"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -972,6 +3084,30 @@
     "Take the photo now": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التقط الصورة الآن"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Foto jetzt aufnehmen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hacer la foto ahora"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prendre la photo maintenant"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -983,6 +3119,30 @@
     "Technique": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التقنية"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Technik"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Técnica"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Technique"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -994,6 +3154,30 @@
     "That code didn't work. Ask for a new email.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم ينجح هذا الرمز. اطلب بريدًا جديدًا."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Code hat nicht funktioniert. Fordern Sie eine neue E-Mail an."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ese código no ha funcionado. Pide un correo nuevo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce code n'a pas fonctionné. Demandez un nouvel e-mail."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1005,6 +3189,30 @@
     "That didn't save. Check your connection and try again.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يُحفظ. تحقّق من اتصالك وحاول مرة أخرى."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das wurde nicht gespeichert. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se ha guardado. Revisa tu conexión e inténtalo de nuevo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'enregistrement a échoué. Vérifiez votre connexion et réessayez."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1016,6 +3224,30 @@
     "That didn't send. Check your connection and try again.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يُرسل. تحقّق من اتصالك وحاول مرة أخرى."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das wurde nicht gesendet. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se ha enviado. Revisa tu conexión e inténtalo de nuevo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'envoi a échoué. Vérifiez votre connexion et réessayez."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1027,6 +3259,30 @@
     "The clinic that did my hair transplant": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "العيادة التي أجرت لي زراعة الشعر"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Klinik, die meine Haartransplantation durchgeführt hat"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La clínica que hizo mi trasplante capilar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La clinique qui a réalisé ma greffe de cheveux"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1038,6 +3294,30 @@
     "The guide could not be loaded.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر تحميل الدليل."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Leitfaden konnte nicht geladen werden."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo cargar la guía."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le guide n'a pas pu être chargé."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1049,6 +3329,30 @@
     "The link couldn't be created right now.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر إنشاء الرابط الآن."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Link konnte gerade nicht erstellt werden."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo crear el enlace ahora mismo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le lien n'a pas pu être créé pour le moment."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1060,6 +3364,30 @@
     "The photo couldn't be saved. Check that your iPhone has free space.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر حفظ الصورة. تأكّد من وجود مساحة فارغة على iPhone."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Foto konnte nicht gespeichert werden. Prüfen Sie, ob auf Ihrem iPhone genug Speicher frei ist."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo guardar la foto. Comprueba que tu iPhone tenga espacio libre."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La photo n'a pas pu être enregistrée. Vérifiez que votre iPhone dispose d'espace libre."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1071,6 +3399,30 @@
     "The photos already sent are deleted from the server. They stay on your iPhone.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تُحذف الصور المُرسلة من الخادم، وتبقى على iPhone الخاص بك."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bereits gesendete Fotos werden vom Server gelöscht. Auf Ihrem iPhone bleiben sie erhalten."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las fotos ya enviadas se eliminan del servidor. Se quedan en tu iPhone."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les photos déjà envoyées sont supprimées du serveur. Elles restent sur votre iPhone."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1082,6 +3434,30 @@
     "The video couldn't be made. Try again.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر إنشاء الفيديو. حاول مرة أخرى."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Video konnte nicht erstellt werden. Bitte erneut versuchen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo crear el vídeo. Inténtalo de nuevo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La vidéo n'a pas pu être créée. Réessayez."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1093,6 +3469,30 @@
     "This build can't connect yet.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يمكن لهذا الإصدار الاتصال بعد."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diese Version kann sich noch nicht verbinden."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta versión aún no puede conectarse."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cette version ne peut pas encore se connecter."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1104,6 +3504,30 @@
     "This can't be undone.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يمكن التراجع عن ذلك."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das kann nicht rückgängig gemacht werden."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta acción no se puede deshacer."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cette action est irréversible."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1115,6 +3539,30 @@
     "This invite has expired or was already used. Ask your clinic for a new one, or use the clinic code.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "انتهت صلاحية هذه الدعوة أو سبق استخدامها. اطلب دعوة جديدة من عيادتك أو استخدم رمز العيادة."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diese Einladung ist abgelaufen oder wurde bereits verwendet. Bitten Sie Ihre Klinik um eine neue oder verwenden Sie den Klinikcode."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta invitación ha caducado o ya se usó. Pide una nueva a tu clínica o usa el código de la clínica."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cette invitation a expiré ou a déjà été utilisée. Demandez-en une nouvelle à votre clinique ou utilisez le code de la clinique."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1126,6 +3574,30 @@
     "This list doesn't diagnose anything. If something worries you, write to your clinic. In an emergency, call your local emergency number.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هذه القائمة لا تقدّم أي تشخيص. إذا أقلقك شيء، راسل عيادتك. في الحالات الطارئة، اتصل برقم الطوارئ المحلي."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diese Liste stellt keine Diagnose. Wenn Sie etwas beunruhigt, schreiben Sie Ihrer Klinik. Im Notfall rufen Sie den örtlichen Notruf an."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta lista no diagnostica nada. Si algo te preocupa, escribe a tu clínica. En caso de urgencia, llama al número de emergencias local."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cette liste ne pose aucun diagnostic. Si quelque chose vous inquiète, écrivez à votre clinique. En cas d'urgence, appelez le numéro d'urgence local."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1137,6 +3609,30 @@
     "This photo stays on your iPhone. It goes to your clinic only if you've agreed to that.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تبقى هذه الصورة على iPhone الخاص بك، ولا تصل إلى عيادتك إلا إذا وافقت على ذلك."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dieses Foto bleibt auf Ihrem iPhone. Es geht nur an Ihre Klinik, wenn Sie dem zugestimmt haben."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta foto se queda en tu iPhone. Solo llega a tu clínica si lo has aceptado."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cette photo reste sur votre iPhone. Elle n'est envoyée à votre clinique que si vous l'avez accepté."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1148,6 +3644,30 @@
     "Today's progress photos take a minute. Same place, same light as last time.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "صور التقدّم لليوم تستغرق دقيقة. المكان نفسه والإضاءة نفسها كالمرة السابقة."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die heutigen Fortschrittsfotos dauern eine Minute. Gleicher Ort, gleiches Licht wie beim letzten Mal."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las fotos de progreso de hoy llevan un minuto. Mismo lugar, misma luz que la última vez."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les photos de suivi du jour prennent une minute. Même endroit, même lumière que la dernière fois."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1159,6 +3679,30 @@
     "Too bright: step out of direct light": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الإضاءة قوية جدًا: ابتعد عن الضوء المباشر"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zu hell: aus dem direkten Licht gehen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demasiada luz: apártate de la luz directa"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trop lumineux : sortez de la lumière directe"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1170,6 +3714,30 @@
     "Use another email": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استخدم بريدًا آخر"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Andere E-Mail verwenden"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usar otro correo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utiliser une autre adresse e-mail"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1181,6 +3749,30 @@
     "View": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الزاوية"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ansicht"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vista"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vue"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1192,6 +3784,30 @@
     "We can't see your face yet": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا نرى وجهك بعد"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wir sehen Ihr Gesicht noch nicht"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aún no vemos tu cara"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nous ne voyons pas encore votre visage"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1203,6 +3819,30 @@
     "We couldn't delete your account. Try again later.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر علينا حذف حسابك. حاول لاحقًا."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wir konnten Ihr Konto nicht löschen. Versuchen Sie es später erneut."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No pudimos eliminar tu cuenta. Inténtalo más tarde."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nous n'avons pas pu supprimer votre compte. Réessayez plus tard."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1214,6 +3854,30 @@
     "We couldn't save this. Check your connection and try again.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر علينا الحفظ. تحقّق من اتصالك وحاول مرة أخرى."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wir konnten das nicht speichern. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No pudimos guardarlo. Revisa tu conexión e inténtalo de nuevo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nous n'avons pas pu l'enregistrer. Vérifiez votre connexion et réessayez."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1225,6 +3889,30 @@
     "We couldn't send the email. Check the address and try again.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر علينا إرسال البريد. تحقّق من العنوان وحاول مرة أخرى."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wir konnten die E-Mail nicht senden. Prüfen Sie die Adresse und versuchen Sie es erneut."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No pudimos enviar el correo. Revisa la dirección e inténtalo de nuevo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nous n'avons pas pu envoyer l'e-mail. Vérifiez l'adresse et réessayez."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1236,6 +3924,30 @@
     "We don't recognise that clinic code.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا نتعرّف على رمز العيادة هذا."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diesen Klinikcode kennen wir nicht."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No reconocemos ese código de clínica."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nous ne reconnaissons pas ce code de clinique."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1247,6 +3959,30 @@
     "Week %lld of 52": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الأسبوع %lld من 52"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Woche %lld von 52"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Semana %lld de 52"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Semaine %lld sur 52"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1258,6 +3994,30 @@
     "With %@": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مع %@"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mit %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Con %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avec %@"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1269,6 +4029,30 @@
     "Would you leave a review?": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هل تترك تقييمًا؟"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Würden Sie eine Bewertung hinterlassen?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Dejarías una reseña?"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laisseriez-vous un avis ?"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1280,6 +4064,30 @@
     "Write to %@ on WhatsApp": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "راسل %@ عبر واتساب"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An %@ auf WhatsApp schreiben"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escribir a %@ por WhatsApp"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écrire à %@ sur WhatsApp"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1291,6 +4099,30 @@
     "Write to your clinic": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "راسل عيادتك"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ihrer Klinik schreiben"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escribir a tu clínica"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écrire à votre clinique"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1302,6 +4134,30 @@
     "You need at least two photos of this view.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تحتاج إلى صورتين على الأقل من هذه الزاوية."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sie brauchen mindestens zwei Fotos aus dieser Ansicht."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Necesitas al menos dos fotos de esta vista."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il vous faut au moins deux photos de cette vue."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1313,6 +4169,30 @@
     "You'll need an invite or code from your clinic to start.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تحتاج إلى دعوة أو رمز من عيادتك للبدء."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zum Start brauchen Sie eine Einladung oder einen Code Ihrer Klinik."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para empezar necesitas una invitación o un código de tu clínica."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour commencer, il vous faut une invitation ou un code de votre clinique."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1324,6 +4204,30 @@
     "Your clinic": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عيادتك"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ihre Klinik"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu clínica"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre clinique"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1335,6 +4239,30 @@
     "Your clinic can tell you these if you're not sure.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إن لم تكن متأكدًا، يمكن لعيادتك إخبارك بها."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wenn Sie unsicher sind, kann Ihre Klinik Ihnen diese Angaben machen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si tienes dudas, tu clínica te lo puede decir."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En cas de doute, votre clinique peut vous les indiquer."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1346,6 +4274,30 @@
     "Your clinic gives you GRAFT: a day-by-day guide and a photo diary taken from the same angle every time.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تقدّم لك عيادتك GRAFT: دليلًا يومًا بيوم ومذكرة صور تُلتقط من الزاوية نفسها في كل مرة."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ihre Klinik stellt Ihnen GRAFT bereit: einen Leitfaden für jeden Tag und ein Fototagebuch, immer aus demselben Winkel."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu clínica te ofrece GRAFT: una guía día a día y un diario de fotos tomado siempre desde el mismo ángulo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre clinique vous offre GRAFT : un guide au jour le jour et un journal photo pris toujours sous le même angle."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1357,6 +4309,30 @@
     "Your clinic will see this in its list. If it's urgent, also call them.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ستراه عيادتك في قائمتها. إذا كان الأمر عاجلًا، اتصل بها أيضًا."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ihre Klinik sieht das in ihrer Liste. Wenn es dringend ist, rufen Sie zusätzlich an."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu clínica lo verá en su lista. Si es urgente, llámala también."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre clinique le verra dans sa liste. Si c'est urgent, appelez-la aussi."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1368,6 +4344,30 @@
     "Your clinic's instructions come first.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعليمات عيادتك لها الأولوية."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Anweisungen Ihrer Klinik haben Vorrang."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las indicaciones de tu clínica van primero."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les consignes de votre clinique priment."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1379,6 +4379,30 @@
     "Your clinic's invite is ready.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دعوة عيادتك جاهزة."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Einladung Ihrer Klinik ist bereit."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La invitación de tu clínica está lista."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'invitation de votre clinique est prête."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1390,6 +4414,30 @@
     "Your procedure": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عمليتك"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ihr Eingriff"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu intervención"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre intervention"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1401,6 +4449,30 @@
     "Your score and note go to your clinic as you write them.": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تصل درجتك وملاحظتك إلى عيادتك كما تكتبها."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ihre Bewertung und Notiz gehen so an Ihre Klinik, wie Sie sie schreiben."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu puntuación y tu nota llegan a tu clínica tal como las escribas."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre note et votre commentaire sont transmis à votre clinique tels que vous les écrivez."
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",
@@ -1412,6 +4484,30 @@
     "your clinic": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عيادتك"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ihre Klinik"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "tu clínica"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "votre clinique"
+          }
+        },
         "tr": {
           "stringUnit": {
             "state": "translated",

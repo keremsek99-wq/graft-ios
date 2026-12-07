@@ -1,0 +1,90 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSCameraUsageDescription": {
+      "comment": "Info.plist permission text",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يلتقط GRAFT صور تقدّمك من الزاوية نفسها في كل مرة. تبقى على iPhone الخاص بك ما لم توافق على مشاركتها مع عيادتك."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GRAFT nimmt Ihre Fortschrittsfotos jedes Mal aus demselben Winkel auf. Sie bleiben auf Ihrem iPhone, sofern Sie nicht zustimmen, sie mit Ihrer Klinik zu teilen."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GRAFT takes your progress photos from the same angle each time. They stay on your iPhone unless you agree to share them with your clinic."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GRAFT toma tus fotos de progreso siempre desde el mismo ángulo. Se quedan en tu iPhone salvo que aceptes compartirlas con tu clínica."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GRAFT prend vos photos de suivi toujours sous le même angle. Elles restent sur votre iPhone, sauf si vous acceptez de les partager avec votre clinique."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GRAFT ilerleme fotoğraflarını her seferinde aynı açıdan çeker. Kliniğinle paylaşmayı kabul etmedikçe iPhone'unda kalırlar."
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryAddUsageDescription": {
+      "comment": "Info.plist permission text",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "احفظ الفيديو المتسارع في مكتبة صورك."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speichern Sie Ihr Zeitraffer-Video in Ihrer Fotomediathek."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save your timelapse video to your photo library."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guarda tu vídeo timelapse en tu fototeca."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enregistrez votre vidéo timelapse dans votre photothèque."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zaman atlamalı videonu fotoğraf arşivine kaydet."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
