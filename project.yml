@@ -23,7 +23,7 @@ settings:
     ENABLE_USER_SCRIPT_SANDBOXING: NO
     LOCALIZATION_PREFERS_STRING_CATALOGS: YES
     GRAFT_SUPABASE_URL: https://kcmsbftknsmxbbvtxaig.supabase.co
-    GRAFT_WEB_ORIGIN: https://graft-web-rouge.vercel.app
+    GRAFT_WEB_ORIGIN: https://graft-web.ilmek-oyun.workers.dev
     # Publishable key: passed by CI from the repository variable SUPABASE_PUBLISHABLE_KEY.
     GRAFT_SUPABASE_KEY: ""
 configFiles:
